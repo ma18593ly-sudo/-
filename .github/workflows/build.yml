@@ -23,8 +23,8 @@ jobs:
                   applicationId "com.mohamed.shifts"
                   minSdk 26
                   targetSdk 34
-                  versionCode 12
-                  versionName "4.3"
+                  versionCode 13
+                  versionName "4.4"
               }
               signingConfigs {
                   debug {
@@ -405,7 +405,7 @@ jobs:
           shiftT:'الوردية',forTeam:'لصالح',backDate:'تاريخ الرد (اختياري)',
           period:'الفترة',thisMonth:'هذا الشهر',lastMonth:'الشهر الماضي',custom:'مخصص',generate:'إنشاء التقرير',copy:'📋 نسخ',share:'📤 مشاركة',print:'🖨️ طباعة / PDF',copied:'تم النسخ',
           include:'يشمل',secShifts:'ملخص وردياتي',secIncidents:'الحوادث',secCards:'استلام وتسليم البطاقات',secTeam:'الغياب والإجازات والاستدعاءات والتبديل',secNotes:'ملاحظات التسليم',secLogs:'تغيير السجلات',secUni:'صرف الزي',secWarn:'الإنذارات',
-          shifts:'وردية',hours:'ساعة',nothing:'لا يوجد',total:'المجموع',report:'تقرير',
+          shifts:'وردية',hours:'ساعة',nothing:'لا يوجد',total:'المجموع',planC:'شفتات الشهر',report:'تقرير',
           language:'اللغة',theme:'المظهر',dark:'ليلي',light:'نهاري',auto:'تلقائي',myName:'اسمي',times:'الأوقات',
           startTime:'بداية دوام النهار',fpStart:'بداية البصمة',fpEnd:'نهاية البصمة',logFrom:'تغيير السجلات من',logTo:'إلى',cardsTotal:'عدد بطاقات الدخول',minRest:'أقل راحة بين ورديتين (ساعة)',
           anchor:'أول يوم نهار لفريق 1 (مرجع الحساب)',
@@ -460,7 +460,7 @@ jobs:
       - name: Create project files (8)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
-          notes2:'التنبيهات',addNote:'+ تنبيه',noteText:'نص التنبيه',due:'حان وقتها',upcomingN:'جاية',doneN:'منتهية',noNotes2:'ما فيه تنبيهات',trainSoon:'🎓 تدريب قريب',rFp:'البصمة',notifs:'🔔 الإشعارات على التلفون',notifOnL:'تشغيل الإشعارات',nPermB:'السماح بالإشعارات',nExactB:'المنبهات الدقيقة',nPermOk:'✓ مسموح',nPermNo:'✗ مش مسموح',nExactNo:'✗ ممكن تتأخر كم دقيقة',nT_fp:'👆 البصمة',nT_locks:'🔑 الأقفال والبوابات',nT_lights:'💡 الإنارة (المغرب/الشروق)',nT_logs:'📒 تغيير الأوراق',nT_notes:'📌 تنبيهاتي',openAppR:'📲 افتح تطبيق الورديات',openAppB:'لتحديث التذكيرات للأسبوعين الجايين',locL:'موقع حساب الشمس (طرابلس افتراضي)',modeSite:'تلفون الموقع',wSiteD:'تلفون ثابت في الموقع لكل الفرق: يتظبط لوحده على الفريق اللي في الدوام، مع التذكيرات والاستلام والحضور',siteOf:'الموقع',pinL:'الرقم السري (للمشرف/المدير)',pinPh:'4 أرقام — اختياري',pinAsk:'أدخل الرقم السري',pinBad:'الرقم غلط',nowDuty:'الآن',check:'الاستلام',ann:'الإعلانات',emerg:'الطوارئ',ckTitle:'✅ استلام الوردية',attTitle:'👥 الحضور',annAdd:'+ إعلان',annPh:'نص الإعلان…',noAnn:'ما فيه إعلانات',emAdd:'+ رقم',emName:'الاسم',call:'📞 اتصال',noPhone:'ما فيه رقم — أضفه من ملف الموظف',todayRem:'تذكيرات الوردية',ok_:'تم ✓',ckNote:'ملاحظة',ckItemsL:'قائمة الاستلام',rLocksS:'تفقد الأقفال والبوابات — بداية الوردية',rLocksE:'تفقد الأقفال والبوابات — نهاية الوردية',rLightOn:'تشغيل الإنارة الخارجية',rLightOff:'إطفاء الإنارة الخارجية',rSunset:'المغرب',rSunrise:'الشروق',rLogs:'تغيير أوراق Staff وVisitors',widgets:'ودجت الشاشة الرئيسية',addWidget:'➕ حط الودجت على الشاشة',wMed:'متوسط — وردية اليوم والأيام الجاية',wSm:'صغير — وردية اليوم',wOff:'صغير — الراحة الجاية',widgetNA:'الودجت متاح في تطبيق أندرويد — أو ضيفه من قائمة الودجت في تلفونك'},
+          notes2:'التنبيهات',addNote:'+ تنبيه',noteText:'نص التنبيه',due:'حان وقتها',upcomingN:'جاية',doneN:'منتهية',noNotes2:'ما فيه تنبيهات',trainSoon:'🎓 تدريب قريب',rFp:'البصمة',rPre:'ورديتك بعد ساعة',rShort:'نقص في تيمك',rTrain:'تدريب بكرة',rEvals:'آخر يوم في الشهر — التقييم الشهري',rStock:'شحنة المخزون الأسبوعية',rStockB:'وزّعها على التيمات الثلاثة',nT_pre:'قبل ورديتي بساعة',nT_short:'نقص في تيمي (قبلها بيوم)',nT_train:'التدريب (قبله بيوم)',nT_evals:'التقييم الشهري',nT_stock:'المخزون الأسبوعي',notifs:'🔔 الإشعارات على التلفون',notifOnL:'تشغيل الإشعارات',nPermB:'السماح بالإشعارات',nExactB:'المنبهات الدقيقة',nPermOk:'✓ مسموح',nPermNo:'✗ مش مسموح',nExactNo:'✗ ممكن تتأخر كم دقيقة',nT_fp:'👆 البصمة',nT_locks:'🔑 الأقفال والبوابات',nT_lights:'💡 الإنارة (المغرب/الشروق)',nT_logs:'📒 تغيير الأوراق',nT_notes:'📌 تنبيهاتي',openAppR:'📲 افتح تطبيق الورديات',openAppB:'لتحديث التذكيرات للأسبوعين الجايين',locL:'موقع حساب الشمس (طرابلس افتراضي)',modeSite:'تلفون الموقع',wSiteD:'تلفون ثابت في الموقع لكل الفرق: يتظبط لوحده على الفريق اللي في الدوام، مع التذكيرات والاستلام والحضور',siteOf:'الموقع',pinL:'الرقم السري (للمشرف/المدير)',pinPh:'4 أرقام — اختياري',pinAsk:'أدخل الرقم السري',pinBad:'الرقم غلط',nowDuty:'الآن',check:'الاستلام',ann:'الإعلانات',emerg:'الطوارئ',ckTitle:'✅ استلام الوردية',attTitle:'👥 الحضور',annAdd:'+ إعلان',annPh:'نص الإعلان…',noAnn:'ما فيه إعلانات',emAdd:'+ رقم',emName:'الاسم',call:'📞 اتصال',noPhone:'ما فيه رقم — أضفه من ملف الموظف',todayRem:'تذكيرات الوردية',ok_:'تم ✓',ckNote:'ملاحظة',ckItemsL:'قائمة الاستلام',rLocksS:'تفقد الأقفال والبوابات — بداية الوردية',rLocksE:'تفقد الأقفال والبوابات — نهاية الوردية',rLightOn:'تشغيل الإنارة الخارجية',rLightOff:'إطفاء الإنارة الخارجية',rSunset:'المغرب',rSunrise:'الشروق',rLogs:'تغيير أوراق Staff وVisitors',widgets:'ودجت الشاشة الرئيسية',addWidget:'➕ حط الودجت على الشاشة',wMed:'متوسط — وردية اليوم والأيام الجاية',wSm:'صغير — وردية اليوم',wOff:'صغير — الراحة الجاية',widgetNA:'الودجت متاح في تطبيق أندرويد — أو ضيفه من قائمة الودجت في تلفونك'},
           en:{app:'Shifts',home:'Home',cal:'Calendar',emp:'Staff',log:'Log',rep:'Reports',set:'Settings',
           D:'Day',N:'Night',O:'Off',first:'1st day',second:'2nd day',onDuty:'On duty now',ends:'ends',
           yourNext:'Your next shift',nextShift:'Next shift',nextOff:'Next day off',fp:'Fingerprint',work:'Duty',today:'Today',
@@ -475,7 +475,7 @@ jobs:
           shiftT:'Shift',forTeam:'For',backDate:'Return date (optional)',
           period:'Period',thisMonth:'This month',lastMonth:'Last month',custom:'Custom',generate:'Generate report',copy:'📋 Copy',share:'📤 Share',print:'🖨️ Print / PDF',copied:'Copied',
           include:'Include',secShifts:'My shifts summary',secIncidents:'Incidents',secCards:'Card handover',secTeam:'Absences, leave, call-ins & swaps',secNotes:'Handover notes',secLogs:'Log changes',secUni:'Uniform issues',secWarn:'Warnings',
-          shifts:'shifts',hours:'hours',nothing:'None',total:'Total',report:'Report',
+          shifts:'shifts',hours:'hours',nothing:'None',total:'Total',planC:'Month shifts',report:'Report',
           language:'Language',theme:'Theme',dark:'Dark',light:'Light',auto:'Auto',myName:'My name',times:'Times',
           startTime:'Day duty starts',fpStart:'Fingerprint opens',fpEnd:'Fingerprint closes',logFrom:'Log change from',logTo:'to',cardsTotal:'Number of access cards',minRest:'Minimum rest between shifts (hours)',
           anchor:'First day shift of team 1 (reference)',
@@ -486,14 +486,14 @@ jobs:
           openLog:'Open log',dayShift:'Day shift',nightShift:'Night shift',
           generated:'Generated',nightNote:'Night: same times +12h',hint:'Rotation: 12h — 2 days, 2 nights, 2 off',
           days:'days',incCount:'Incidents',upcoming:'Upcoming days',
-          uni:'Uniform',uniNew:'+ Issue uniform',uniItems:'Uniform items',items:'Items',qty:'Qty',size:'Size',people:'Employees',all:'All',none:'Clear',nextStep:'Next',sizes:'Sizes',lastSizes:'Latest sizes',history:'Issue history',lastGot:'Last issued',never:'Never',notReceived:'Received nothing in period',addItem:'+ Add item',itemName:'Item name',pickPeople:'Pick at least one employee',pickItems:'Pick at least one item',
-          u_shirt:'Shirt',u_pants:'Trousers',u_shoes:'Shoes',u_coat:'Coat',u_cap:'Cap',
-          newEmp:'+ New employee',move:'🔀 Move',resign:'🚪 Resign',leftOn:'Left on',former:'Former',restoreEmp:'↩️ Return to service',
           EOF_FILE
 
       - name: Create project files (9)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+          uni:'Uniform',uniNew:'+ Issue uniform',uniItems:'Uniform items',items:'Items',qty:'Qty',size:'Size',people:'Employees',all:'All',none:'Clear',nextStep:'Next',sizes:'Sizes',lastSizes:'Latest sizes',history:'Issue history',lastGot:'Last issued',never:'Never',notReceived:'Received nothing in period',addItem:'+ Add item',itemName:'Item name',pickPeople:'Pick at least one employee',pickItems:'Pick at least one item',
+          u_shirt:'Shirt',u_pants:'Trousers',u_shoes:'Shoes',u_coat:'Coat',u_cap:'Cap',
+          newEmp:'+ New employee',move:'🔀 Move',resign:'🚪 Resign',leftOn:'Left on',former:'Former',restoreEmp:'↩️ Return to service',
           name:'Name',phone:'Phone',notes:'Notes',startDate:'Start date',moveDate:'Move date',newTeam:'To',reason:'Reason',addReplacement:'Add a new employee in their place',newName:'New employee name',needName:'Enter a name',active:'Active',noMembers:'None',
           searchPh:'🔍 Search by name…',list:'List',info:'Info',duty:'Duty',warns:'Warnings',
           w_verbal:'Verbal',w_written:'Written',w_deduct:'With deduction',w_final:'Final warning',addWarn:'+ Warning',suggested:'Suggested level',deduct:'Deduction',dedDays:'days',dedAmount:'LYD',value:'Value',noWarns:'No warnings',
@@ -530,7 +530,7 @@ jobs:
       - name: Create project files (10)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
-          notes2:'Reminders',addNote:'+ Reminder',noteText:'Reminder text',due:'Due',upcomingN:'Upcoming',doneN:'Done',noNotes2:'No reminders',trainSoon:'🎓 Training soon',rFp:'Fingerprint',notifs:'🔔 Phone notifications',notifOnL:'Enable notifications',nPermB:'Allow notifications',nExactB:'Exact alarms',nPermOk:'✓ Allowed',nPermNo:'✗ Not allowed',nExactNo:'✗ may be a few minutes late',nT_fp:'👆 Fingerprint',nT_locks:'🔑 Locks & gates',nT_lights:'💡 Lights (sunset/sunrise)',nT_logs:'📒 Sheet change',nT_notes:'📌 My reminders',openAppR:'📲 Open the Shifts app',openAppB:'to refresh reminders for the next two weeks',locL:'Sun location (Tripoli default)',modeSite:'Site phone',wSiteD:'A fixed phone at the site for all teams: follows the team on duty, with reminders, check-in and attendance',siteOf:'Site',pinL:'PIN (supervisor/manager)',pinPh:'4 digits — optional',pinAsk:'Enter PIN',pinBad:'Wrong PIN',nowDuty:'Now',check:'Check-in',ann:'Notices',emerg:'Emergency',ckTitle:'✅ Shift check-in',attTitle:'👥 Attendance',annAdd:'+ Notice',annPh:'Notice text…',noAnn:'No notices',emAdd:'+ Number',emName:'Name',call:'📞 Call',noPhone:'No number — add it in the employee file',todayRem:'Shift reminders',ok_:'Done ✓',ckNote:'Note',ckItemsL:'Check-in items',rLocksS:'Check locks & gates — shift start',rLocksE:'Check locks & gates — shift end',rLightOn:'Turn ON outdoor lights',rLightOff:'Turn OFF outdoor lights',rSunset:'Sunset',rSunrise:'Sunrise',rLogs:'Change Staff & Visitors sheets',widgets:'Home-screen widget',addWidget:'➕ Add widget to home screen',wMed:'Medium — today + next days',wSm:'Small — today\'s shift',wOff:'Small — next day off',widgetNA:'Widgets work in the Android app — or add from your launcher\'s widget list'}};
+          notes2:'Reminders',addNote:'+ Reminder',noteText:'Reminder text',due:'Due',upcomingN:'Upcoming',doneN:'Done',noNotes2:'No reminders',trainSoon:'🎓 Training soon',rFp:'Fingerprint',rPre:'Your shift starts in 1 hour',rShort:'Shortage in your team',rTrain:'Training tomorrow',rEvals:'Last day of the month — monthly evaluations',rStock:'Weekly stock shipment',rStockB:'Split it across the three teams',nT_pre:'1 hour before my shift',nT_short:'Shortage in my team (a day before)',nT_train:'Training (a day before)',nT_evals:'Monthly evaluations',nT_stock:'Weekly stock',notifs:'🔔 Phone notifications',notifOnL:'Enable notifications',nPermB:'Allow notifications',nExactB:'Exact alarms',nPermOk:'✓ Allowed',nPermNo:'✗ Not allowed',nExactNo:'✗ may be a few minutes late',nT_fp:'👆 Fingerprint',nT_locks:'🔑 Locks & gates',nT_lights:'💡 Lights (sunset/sunrise)',nT_logs:'📒 Sheet change',nT_notes:'📌 My reminders',openAppR:'📲 Open the Shifts app',openAppB:'to refresh reminders for the next two weeks',locL:'Sun location (Tripoli default)',modeSite:'Site phone',wSiteD:'A fixed phone at the site for all teams: follows the team on duty, with reminders, check-in and attendance',siteOf:'Site',pinL:'PIN (supervisor/manager)',pinPh:'4 digits — optional',pinAsk:'Enter PIN',pinBad:'Wrong PIN',nowDuty:'Now',check:'Check-in',ann:'Notices',emerg:'Emergency',ckTitle:'✅ Shift check-in',attTitle:'👥 Attendance',annAdd:'+ Notice',annPh:'Notice text…',noAnn:'No notices',emAdd:'+ Number',emName:'Name',call:'📞 Call',noPhone:'No number — add it in the employee file',todayRem:'Shift reminders',ok_:'Done ✓',ckNote:'Note',ckItemsL:'Check-in items',rLocksS:'Check locks & gates — shift start',rLocksE:'Check locks & gates — shift end',rLightOn:'Turn ON outdoor lights',rLightOff:'Turn OFF outdoor lights',rSunset:'Sunset',rSunrise:'Sunrise',rLogs:'Change Staff & Visitors sheets',widgets:'Home-screen widget',addWidget:'➕ Add widget to home screen',wMed:'Medium — today + next days',wSm:'Small — today\'s shift',wOff:'Small — next day off',widgetNA:'Widgets work in the Android app — or add from your launcher\'s widget list'}};
           const DAYS={ar:['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']};
           const SDAYS={ar:['أحد','اثنين','ثلاثاء','أربعاء','خميس','جمعة','سبت'],en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat']};
           const MONTHS={ar:['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
@@ -570,14 +570,14 @@ jobs:
               if(!e.to)e.to=e.from;return e;});
             // v3.2 → v3.3: covers & call-ins become assignments
             const ev2=[];st.events.forEach(e=>{
-              if(e.type==='callout'){st.asg.push({id:e.id,k:e.from,type:e.st||'D',team:e.team!=null?+e.team:0,site:e.site||'compound',pid:e.p1,for:null,note:e.note||''});return;}
-              if(e.type==='absence'&&e.cov){const ab=findP(st,e.p1);let k=e.from;while(k<=e.to){const tm=ab?teamAtP(ab,k):0;let ty=e.from===e.to&&e.st?e.st:shiftOfC(st.cfg,parseD(k),tm).type;
-                  if(ty!=='O'){let si=ab?(ab.role==='res'?'compound':siteOfP(ab,k)):'compound';st.asg.push({id:e.id+'_'+k,k,type:ty,team:tm,site:si,pid:e.cov,for:e.p1,note:''});}
           EOF_FILE
 
       - name: Create project files (11)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+              if(e.type==='callout'){st.asg.push({id:e.id,k:e.from,type:e.st||'D',team:e.team!=null?+e.team:0,site:e.site||'compound',pid:e.p1,for:null,note:e.note||''});return;}
+              if(e.type==='absence'&&e.cov){const ab=findP(st,e.p1);let k=e.from;while(k<=e.to){const tm=ab?teamAtP(ab,k):0;let ty=e.from===e.to&&e.st?e.st:shiftOfC(st.cfg,parseD(k),tm).type;
+                  if(ty!=='O'){let si=ab?(ab.role==='res'?'compound':siteOfP(ab,k)):'compound';st.asg.push({id:e.id+'_'+k,k,type:ty,team:tm,site:si,pid:e.cov,for:e.p1,note:''});}
                   const d=parseD(k);d.setDate(d.getDate()+1);k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
                 delete e.cov;delete e.st;}
               ev2.push(e);});
@@ -586,7 +586,7 @@ jobs:
           function siteOfP(p,k){let st=p.site||'compound';const h=(p.hist||[]).filter(x=>x.site).sort((a,b)=>a.from<b.from?-1:1);if(h.length){st=h[0].site;h.forEach(x=>{if(x.from<=k)st=x.site;});}return st;}
           function findP(st,id){return st.cfg.people.find(p=>p.id===id);}
           function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}pushWidget();}
-          function notifEnabled(){const c=C();return c.notifOn==null?isSite():!!c.notifOn;}
+          function notifEnabled(){const c=C();return c.notifOn==null?true:!!c.notifOn;}
           function pushNotifs(){try{const A=window.AndroidBridge;if(!A||!A.scheduleNotifs||!S.cfg||!S.cfg.mode)return;if(!notifEnabled()){A.scheduleNotifs('[]');return;}
             const n0=Date.now(),l=reminders(n0,n0+14*864e5).filter(r=>!S.remDone[r.key]).map(r=>({key:r.key,at:r.at,title:r.title,body:r.body}));const last=l.length?l[l.length-1].at:n0;l.push({key:'openapp',at:Math.min(last+36e5,n0+13*864e5+36e5),title:t('openAppR'),body:t('openAppB')});l.sort((a,b)=>a.at-b.at);A.scheduleNotifs(JSON.stringify(l));}catch(e){}}
           function syncDone(){try{const A=window.AndroidBridge;if(!A||!A.getDone)return;const k=JSON.parse(A.getDone()||'[]');if(k.length){k.forEach(x=>S.remDone[x]=Date.now());A.clearDone&&A.clearDone();try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}}catch(e){}}
@@ -637,17 +637,17 @@ jobs:
           const siteName=id=>id==='both'?t('bothSites'):((C().sites.find(s=>s.id===id)||{}).name||id);
           const siteOpts=sel=>C().sites.map(s=>`<option value="${s.id}" ${s.id===sel?'selected':''}>${esc(s.name)}</option>`).join('');
           const curSite=p=>p.role==='res'?'both':(p.site||'compound');
+          EOF_FILE
+
+      - name: Create project files (12)
+        run: |
+          cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
           const startOf=p=>{const h=(p.hist||[]).slice().sort((a,b)=>a.from<b.from?-1:1);return h.length?h[0].from:'2000-01-01';};
           const employedOn=(p,k)=>k>=startOf(p)&&!(p.left&&k>=p.left);
           const activePeople=()=>people().filter(p=>!p.left);
           const RO={sup:0,mem:1,res:2};
           const SO=p=>p.role==='res'?9:C().sites.findIndex(s=>s.id===curSite(p));
           function teamMembers(k){return activePeople().filter(p=>p.team===k).sort((a,b)=>SO(a)-SO(b)||RO[a.role]-RO[b.role]||pName(a.id).localeCompare(pName(b.id)));}
-          EOF_FILE
-
-      - name: Create project files (12)
-        run: |
-          cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
           function personList(){const o=[];[0,1,2].forEach(k=>teamMembers(k).forEach(p=>o.push({id:p.id,name:pName(p.id),team:p.team,role:p.role,site:curSite(p)})));return o;}
           function pName(id){const p=P(id);if(!p)return id||'';return (p.name||'').trim()||(p.role==='res'?t('reserve'):t('member'));}
           function teamName(i){const cu=((C().teamNames||[])[i]||'').trim();return cu||t('teamWord')+' '+(i+1);}
@@ -709,14 +709,14 @@ jobs:
           function toast(m){const e=$('toast');e.textContent=m;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1700);}
           function copyText(s){try{if(AB&&AB.copy){AB.copy(s);toast(t('copied'));return;}}catch(e){}
             if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(s).then(()=>toast(t('copied')),()=>fallbackCopy(s));else fallbackCopy(s);}
-          function fallbackCopy(s){const ta=document.createElement('textarea');ta.value=s;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(t('copied'));}catch(e){}ta.remove();}
-          function shareText(s){try{if(AB&&AB.share){AB.share(s);return;}}catch(e){}if(navigator.share)navigator.share({text:s}).catch(()=>{});else copyText(s);}
-          function shareFile(name,mime,content){try{if(AB&&AB.shareFile){AB.shareFile(name,mime,content);return;}}catch(e){}
           EOF_FILE
 
       - name: Create project files (13)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+          function fallbackCopy(s){const ta=document.createElement('textarea');ta.value=s;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(t('copied'));}catch(e){}ta.remove();}
+          function shareText(s){try{if(AB&&AB.share){AB.share(s);return;}}catch(e){}if(navigator.share)navigator.share({text:s}).catch(()=>{});else copyText(s);}
+          function shareFile(name,mime,content){try{if(AB&&AB.shareFile){AB.shareFile(name,mime,content);return;}}catch(e){}
             try{const f=new File([content],name,{type:mime});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(()=>{});return;}}catch(e){}
             try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type:mime}));a.download=name;document.body.appendChild(a);a.click();a.remove();}catch(e){copyText(content);}}
           function printHtml(html,title){try{if(AB&&AB.print){AB.print(html,title);return;}}catch(e){}const w=window.open('','_blank');if(w){w.document.write(html);w.document.close();setTimeout(()=>w.print(),300);}}
@@ -767,15 +767,15 @@ jobs:
             S.asg.forEach(a=>{if(a.k<A||a.k>B)return;const c=conflicts(a.pid,a.k,a.type,a.id,a.team);if(c.length)out.push({pid:a.pid,k:a.k,ty:a.type,c});});
             S.events.forEach(e=>{if(e.type!=='swap')return;const chk=(pid,k,ty)=>{if(!pid||!k||k<A||k>B)return;const c=conflicts(pid,k,ty,e.id);if(c.length)out.push({pid,k,ty,c});};chk(e.p1,e.from,e.st);if(e.back)chk(e.p2,e.back,e.st2);});
             return out;}
-          function rHome(){if(isPM())return rHomePM();if(isSite())return rHomeSite();const v=$('v-home');const td=shiftOf(now,C().myTeam);const ms=myShiftAround(now);let h='';const on=ms&&ms.s<=now;
-            if(on&&logReminderActive(ms))h+=`<div class="alert" data-go="log">${t('logReminder')}</div>`;
-            if(ms){const ty=ms.type,ht=on?ty:td.type;
-              const left=Math.max(0,Math.round(((on?ms.e:ms.s)-now)/6e4));const ar=L()==='ar';
           EOF_FILE
 
       - name: Create project files (14)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+          function rHome(){if(isPM())return rHomePM();if(isSite())return rHomeSite();const v=$('v-home');const td=shiftOf(now,C().myTeam);const ms=myShiftAround(now);let h='';const on=ms&&ms.s<=now;
+            if(on&&logReminderActive(ms))h+=`<div class="alert" data-go="log">${t('logReminder')}</div>`;
+            if(ms){const ty=ms.type,ht=on?ty:td.type;
+              const left=Math.max(0,Math.round(((on?ms.e:ms.s)-now)/6e4));const ar=L()==='ar';
               const lh=left>=1440?(ar?Math.floor(left/1440)+' يوم و'+Math.floor(left%1440/60)+' س':Math.floor(left/1440)+'d '+Math.floor(left%1440/60)+'h'):Math.floor(left/60)+':'+pad(left%60);
               h+=`<div class="hero ${ht}"><div class="ico">${ICO[ht]}</div><span class="cd">⏳ ${ar?(on?'ينتهي بعد ':'يبدأ بعد ')+lh:(on?'ends in ':'starts in ')+lh}</span><div class="lbl">${t('today')} — ${fmt(now)} · ${esc(teamFull(C().myTeam))}</div>`;
               if(on)h+=`<div class="big">${t('onDuty')} — ${t(ty)}</div><div class="sub">${t('ends')} ${hm(ms.st+720)} · ${ms.pos===1?t('first'):t('second')}</div>`;
@@ -809,14 +809,14 @@ jobs:
                 return `<div class="tl" style="padding:6px 10px;margin-bottom:4px;flex-wrap:wrap"><span class="bad">❌ ${esc(pName(p.id))} <span class="muted">(${why})</span></span>`+(cv?`<span>↳ ${esc(pName(cv.pid))} <button class="btn sm dang" data-delasg="${cv.id}">✕</button></span>`:(swappedOut(p.id,k)?'':`<button class="btn sm pri" data-cover="${k}|${ty}|${si.team}|${st.site}|${p.id}">${t('cover')}</button>`))+`</div>`;}).join('');
               h+=st.asg.filter(a=>!a.for).map(a=>`<div class="tl" style="padding:6px 10px;margin-bottom:4px"><span>📞 ${esc(pName(a.pid))} <span class="muted">(${esc(teamName(P(a.pid)?P(a.pid).team:0))})</span></span><button class="btn sm dang" data-delasg="${a.id}">✕</button></div>`).join('');
               h+=st.swIn.map(id=>`<div class="tl" style="padding:6px 10px;margin-bottom:4px"><span>🔁 ${esc(pName(id))}</span></div>`).join('');});
-            if(si.res.length)h+=`<div class="muted" style="margin-top:6px">🔁 ${t('reserve')}: ${si.res.map(r=>{const a=S.asg.find(x=>x.pid===r.id&&x.k===k&&x.type===ty);return esc(pName(r.id))+(a?` → ${a.for?t('inPlaceOf')+' '+esc(pName(a.for)):esc(teamName(a.team))}`:` (${t('onCallRes')})`);}).join(' · ')}</div>`;
-            h+=`<button class="btn sm full" data-xcall="${k}|${ty}|${si.team}">${t('extraCall')}</button></div>`;return h;}
-          function teamsForDay(k){const d=parse(k);let h=slotCard(slotInfo(k,'D'))+slotCard(slotInfo(k,'N'));const ot=teamOn(d,'O');
           EOF_FILE
 
       - name: Create project files (15)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+            if(si.res.length)h+=`<div class="muted" style="margin-top:6px">🔁 ${t('reserve')}: ${si.res.map(r=>{const a=S.asg.find(x=>x.pid===r.id&&x.k===k&&x.type===ty);return esc(pName(r.id))+(a?` → ${a.for?t('inPlaceOf')+' '+esc(pName(a.for)):esc(teamName(a.team))}`:` (${t('onCallRes')})`);}).join(' · ')}</div>`;
+            h+=`<button class="btn sm full" data-xcall="${k}|${ty}|${si.team}">${t('extraCall')}</button></div>`;return h;}
+          function teamsForDay(k){const d=parse(k);let h=slotCard(slotInfo(k,'D'))+slotCard(slotInfo(k,'N'));const ot=teamOn(d,'O');
             h+=`<div class="tl"><span>🛋️ ${t('O')} — ${esc(teamName(ot))}</span><span class="muted">${teamMembers(ot).length}</span></div>`;return h;}
           function bindSlots(v,back){v.querySelectorAll('[data-cover]').forEach(b=>b.onclick=()=>{const[k,ty,tm,si,f]=b.dataset.cover.split('|');pickCover(k,ty,+tm,si,f,back);});
             v.querySelectorAll('[data-xcall]').forEach(b=>b.onclick=()=>{const[k,ty,tm]=b.dataset.xcall.split('|');slotForm(null,k,ty,+tm,back);});
@@ -855,14 +855,14 @@ jobs:
           function rEmp(){const v=$('v-emp');let h=`<div class="qa"><button id="qA"><span>❌</span>${t('qAbs')}</button><button id="qC"><span>📞</span>${t('qCall')}</button><button id="qW"><span>⚠️</span>${t('qWarn')}</button><button id="qU"><span>👕</span>${t('qUni')}</button></div>`;
             h+=`<div class="tabs">${[['list',t('list')],['events',t('events')],['uni',t('uni')]].map(([k,l])=>`<button data-sub="${k}" class="${empSub===k?'on':''}">${l}</button>`).join('')}</div>`;
             if(empSub==='list'){
-              h+=`<input class="search" id="eQ" placeholder="${t('searchPh')}" value="${esc(empQ)}"><div class="tabs">${[['all',t('all')],[0,teamFull(0)],[1,teamFull(1)],[2,teamFull(2)],['former',t('former')]].map(([k,l])=>`<button data-ef="${k}" class="${String(empF)===String(k)?'on':''}">${esc(l)}</button>`).join('')}</div><div class="tabs">${[['all','📍 '+t('allSites')],...C().sites.map(x=>[x.id,'📍 '+x.name])].map(([k,l])=>`<button data-esite="${k}" class="${empSite===k?'on':''}">${esc(l)}</button>`).join('')}</div><div id="eList"></div>
-              <button class="btn pri full" id="eNew">${t('newEmp')}</button>`;}
-            else if(empSub==='events')h+=eventsList(S.events,true);
           EOF_FILE
 
       - name: Create project files (16)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+              h+=`<input class="search" id="eQ" placeholder="${t('searchPh')}" value="${esc(empQ)}"><div class="tabs">${[['all',t('all')],[0,teamFull(0)],[1,teamFull(1)],[2,teamFull(2)],['former',t('former')]].map(([k,l])=>`<button data-ef="${k}" class="${String(empF)===String(k)?'on':''}">${esc(l)}</button>`).join('')}</div><div class="tabs">${[['all','📍 '+t('allSites')],...C().sites.map(x=>[x.id,'📍 '+x.name])].map(([k,l])=>`<button data-esite="${k}" class="${empSite===k?'on':''}">${esc(l)}</button>`).join('')}</div><div id="eList"></div>
+              <button class="btn pri full" id="eNew">${t('newEmp')}</button>`;}
+            else if(empSub==='events')h+=eventsList(S.events,true);
             else h+=uniList();
             v.innerHTML=h;
             $('qA').onclick=()=>evForm('absence');$('qC').onclick=()=>slotForm();$('qW').onclick=()=>warnForm();$('qU').onclick=()=>uniForm();
@@ -906,14 +906,14 @@ jobs:
               $('piR').onchange=e=>{setRole(p,e.target.value);save();rPerson();};
               if($('piBk'))$('piBk').onclick=()=>{delete p.left;delete p.leftNote;save();rPerson();};if($('piM'))$('piM').onclick=()=>moveForm(p);if($('piX'))$('piX').onclick=()=>resignForm(p);}
             if(empTab==='duty'){if(!empMonth)empMonth=new Date(now.getFullYear(),now.getMonth(),1);const A=ymd(empMonth),Bk=ymd(new Date(empMonth.getFullYear(),empMonth.getMonth()+1,0));const r=monthRow(p,A,Bk);
-              let b=`<div class="card"><div class="mnav"><button class="btn" id="dmP">${ar?'›':'‹'}</button><b>${MONTHS[L()][empMonth.getMonth()]} ${empMonth.getFullYear()}</b><button class="btn" id="dmN">${ar?'‹':'›'}</button></div>
-              <div class="kpis"><div class="kpi"><b>${r.total}</b><span>${t('actual')}</span></div><div class="kpi"><b class="D-t">${r.d}</b><span>${t('dayC')}</span></div><div class="kpi"><b class="N-t">${r.n}</b><span>${t('nightC')}</span></div>
-              <div class="kpi"><b>${r.total*12}</b><span>${t('hours')}</span></div><div class="kpi"><b class="bad">${r.abs}</b><span>${t('absC')}</span></div><div class="kpi"><b>${r.extra}</b><span>${t('extraC')}</span></div></div>
           EOF_FILE
 
       - name: Create project files (17)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+              let b=`<div class="card"><div class="mnav"><button class="btn" id="dmP">${ar?'›':'‹'}</button><b>${MONTHS[L()][empMonth.getMonth()]} ${empMonth.getFullYear()}</b><button class="btn" id="dmN">${ar?'‹':'›'}</button></div>
+              <div class="kpis"><div class="kpi"><b>${r.plan}</b><span>${t('planC')}</span></div><div class="kpi"><b>${r.total}</b><span>${t('actual')}</span></div><div class="kpi"><b class="D-t">${r.d}</b><span>${t('dayC')}</span></div><div class="kpi"><b class="N-t">${r.n}</b><span>${t('nightC')}</span></div>
+              <div class="kpi"><b>${r.total*12}</b><span>${t('hours')}</span></div><div class="kpi"><b class="bad">${r.abs}</b><span>${t('absC')}</span></div><div class="kpi"><b>${r.extra}</b><span>${t('extraC')}</span></div></div>
               <div class="sec">${t('workedDays')}</div>`+(r.list.length?r.list.map(x=>`<div class="tl"><span>${fmtK(x.k)}</span><span class="pill ${x.type}-t ${x.type}-b">${ICO[x.type]} ${t(x.type)}${x.kind!=='base'?' · '+t('kind_'+x.kind):''}</span></div>`).join(''):`<div class="empty-msg">${t('nothing')}</div>`)+
               `<button class="btn pri full" id="dmPr">${t('printMonth')}</button></div>`;B.innerHTML=b;
               $('dmP').onclick=()=>{empMonth=new Date(empMonth.getFullYear(),empMonth.getMonth()-1,1);rPerson();};$('dmN').onclick=()=>{empMonth=new Date(empMonth.getFullYear(),empMonth.getMonth()+1,1);rPerson();};
@@ -944,15 +944,15 @@ jobs:
             $('rsS').onclick=()=>{const d=$('rsD').value||ymd(now),rp=$('rsR').checked,nn=$('rsNN').value.trim();if(rp&&!nn){toast(t('needName'));$('rsNN').focus();return;}
               let nid=null;if(rp){nid='p'+uid();people().push({id:nid,name:nn,team:p.team,role:p.role,site:p.site||'compound',hist:[{team:p.team,from:d,site:p.site||'compound'}]});}
               p.left=d;p.leftNote=$('rsN').value.trim();if(p.role==='sup')p.role='mem';save();closeSheet();if(nid)openPerson(nid);else render();toast(t('saved'));};}
-          function empForm(){openSheet(`<h3>${t('newEmp').replace('+ ','')}</h3><label>${t('name')}</label><input id="nwN"><label>${t('teamOf')}</label><select id="nwT">${teamOpts(empF!=='all'&&empF!=='former'?empF:C().myTeam)}</select>
-            <label>${t('role')}</label><select id="nwR"><option value="mem">${t('member')}</option><option value="sup">★ ${t('supervisor')}</option><option value="res">${t('reserve')}</option></select>
-            <label>${t('site')}</label><select id="nwSi">${siteOpts(empSite!=='all'?empSite:'compound')}</select><label>${t('startDate')}</label><input type="date" id="nwD" value="${ymd(now)}"><div class="btns"><button class="btn pri" id="nwOk">${t('save')}</button><button class="btn" id="nwC">${t('cancel')}</button></div>`);
-            $('nwC').onclick=closeSheet;$('nwOk').onclick=()=>{const n=$('nwN').value.trim();if(!n){toast(t('needName'));$('nwN').focus();return;}const k=+$('nwT').value;
           EOF_FILE
 
       - name: Create project files (18)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+          function empForm(){openSheet(`<h3>${t('newEmp').replace('+ ','')}</h3><label>${t('name')}</label><input id="nwN"><label>${t('teamOf')}</label><select id="nwT">${teamOpts(empF!=='all'&&empF!=='former'?empF:C().myTeam)}</select>
+            <label>${t('role')}</label><select id="nwR"><option value="mem">${t('member')}</option><option value="sup">★ ${t('supervisor')}</option><option value="res">${t('reserve')}</option></select>
+            <label>${t('site')}</label><select id="nwSi">${siteOpts(empSite!=='all'?empSite:'compound')}</select><label>${t('startDate')}</label><input type="date" id="nwD" value="${ymd(now)}"><div class="btns"><button class="btn pri" id="nwOk">${t('save')}</button><button class="btn" id="nwC">${t('cancel')}</button></div>`);
+            $('nwC').onclick=closeSheet;$('nwOk').onclick=()=>{const n=$('nwN').value.trim();if(!n){toast(t('needName'));$('nwN').focus();return;}const k=+$('nwT').value;
               const si=$('nwSi').value;const p={id:'p'+uid(),name:n,team:k,role:'mem',site:si,hist:[{team:k,from:$('nwD').value||ymd(now),site:si}]};people().push(p);setRole(p,$('nwR').value);save();closeSheet();render();toast(t('saved'));};}
 
           function movePerson(p,k,si,d){if(!(p.hist||[]).some(x=>x.site))p.hist=(p.hist||[]).map(x=>Object.assign({},x,{site:p.site||'compound'}));
@@ -989,14 +989,14 @@ jobs:
           function rSetup(){if(!wz)startWizard();const v=$('v-setup'),c=C();const N=6;let h=`<div class="muted" style="text-align:center;margin:4px 0 10px">${t('step')} ${wz.step+1} / ${N}</div><div class="lvl" style="margin-bottom:14px">${Array.from({length:N},(_,i)=>`<i class="${i<=wz.step?'on':''}" style="${i<=wz.step?'background:var(--accent)':''}"></i>`).join('')}</div>`;
             const big=(id,on,ico,title,sub)=>`<button class="ecard" data-${id} style="width:100%;border:2px solid ${on?'var(--accent)':'transparent'};text-align:start;font:inherit;color:var(--text)"><div class="av" style="font-size:24px">${ico}</div><div class="in"><div class="nm">${title}</div>${sub?`<div class="mt">${sub}</div>`:''}</div>${on?'<span style="color:var(--accent);font-size:20px">✓</span>':''}</button>`;
             if(wz.step===0)h+=`<div class="card" style="text-align:center;padding:26px 16px"><div style="font-size:54px">🗓️</div><h2 style="font-size:22px;margin:6px 0">${t('wWelcome')}</h2><p class="muted">${t('wWelcomeSub')}</p><p class="muted" style="font-size:11px;margin-top:10px">${t('credit')} · <span dir="ltr">0924682644</span></p></div>
-              <div class="card"><h3>🌐 ${t('language')}</h3><div class="seg"><button data-wl="ar" class="${c.lang==='ar'?'on':''}">العربية</button><button data-wl="en" class="${c.lang==='en'?'on':''}">English</button></div>
-              <h3>🎨 ${t('theme')}</h3><div class="seg">${['dark','light','auto'].map(k=>`<button data-wth="${k}" class="${c.theme===k?'on':''}">${t(k)}</button>`).join('')}</div></div>`;
-            if(wz.step===1)h+=`<h2 style="font-size:19px;margin-bottom:10px">${t('wRoleQ')}</h2>`+big('wm="member"',wz.mode==='member','🧍',t('modeMember'),t('wMemberD'))+big('wm="sup"',wz.mode==='sup','★',t('modeSup'),t('wSupD'))+big('wm="pm"',wz.mode==='pm','🧭',t('modePM'),t('wPMD'))+big('wm="site"',wz.mode==='site','📍',t('modeSite'),t('wSiteD'));
           EOF_FILE
 
       - name: Create project files (19)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+              <div class="card"><h3>🌐 ${t('language')}</h3><div class="seg"><button data-wl="ar" class="${c.lang==='ar'?'on':''}">العربية</button><button data-wl="en" class="${c.lang==='en'?'on':''}">English</button></div>
+              <h3>🎨 ${t('theme')}</h3><div class="seg">${['dark','light','auto'].map(k=>`<button data-wth="${k}" class="${c.theme===k?'on':''}">${t(k)}</button>`).join('')}</div></div>`;
+            if(wz.step===1)h+=`<h2 style="font-size:19px;margin-bottom:10px">${t('wRoleQ')}</h2>`+big('wm="member"',wz.mode==='member','🧍',t('modeMember'),t('wMemberD'))+big('wm="sup"',wz.mode==='sup','★',t('modeSup'),t('wSupD'))+big('wm="pm"',wz.mode==='pm','🧭',t('modePM'),t('wPMD'))+big('wm="site"',wz.mode==='site','📍',t('modeSite'),t('wSiteD'));
             if(wz.step===2&&wz.mode==='site'){h+=`<h2 style="font-size:19px;margin-bottom:10px">📍 ${t('modeSite')}</h2><div class="card"><label>${t('siteOf')}</label><div class="seg">${c.sites.map(x=>`<button data-ws="${x.id}" class="${wz.site===x.id?'on':''}">📍 ${esc(x.name)}</button>`).join('')}</div><label>${t('pinL')}</label><input id="wzPin" type="password" inputmode="numeric" maxlength="6" placeholder="${t('pinPh')}" value="${esc(wz.pin||'')}"></div>`;}
             else if(wz.step===2){h+=`<h2 style="font-size:19px;margin-bottom:10px">${t('wAboutQ')}</h2><div class="card"><label>${t('name')}</label><input id="wzN" value="${esc(wz.name)}">
           `;if(wz.mode!=='pm')h+=`<label>${t('wYourTeam')}</label><div class="seg">${[0,1,2].map(i=>`<button data-wt2="${i}" class="${wz.team===i?'on':''}">${esc(teamFull(i))}</button>`).join('')}</div>`;
@@ -1025,6 +1025,11 @@ jobs:
             q('[data-wpar]',b=>{wz.par=+b.dataset.wpar;rSetup();});
             ['wzF1:fpStart','wzF2:fpEnd','wzSt:start'].forEach(x=>{const[id,k]=x.split(':');if($(id))$(id).onchange=e=>{if(e.target.value)wz[k]=e.target.value;};});
             v.querySelectorAll('[data-wsup]').forEach(i=>i.onchange=()=>{const k=+i.dataset.wsup,n=i.value.trim();const sup=activePeople().find(p=>p.team===k&&p.role==='sup');
+          EOF_FILE
+
+      - name: Create project files (20)
+        run: |
+          cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
               if(sup){if(n)sup.name=n;}else if(n){const p={id:'p'+uid(),name:n,team:k,role:'mem',site:'compound',hist:[{team:k,from:ymd(now),site:'compound'}]};people().push(p);setRole(p,'sup');}save();});
             if($('wzEd'))$('wzEd').onclick=()=>teamEditor(wz.team);
             if($('wzB'))$('wzB').onclick=()=>{wz.step--;rSetup();window.scrollTo(0,0);};
@@ -1032,11 +1037,6 @@ jobs:
               if(wz.step===3){c.anchor=ymd(now);c.off=[0,1,2].map(k=>wz.cls[k]*2+wz.par);c.start=wz.start;c.fpStart=wz.fpStart;c.fpEnd=wz.fpEnd;save();}
               if(wz.step===2||wz.step===4)applyMe();
               if(wz.step===5){applyMe();c.mode=wz.mode;save();wz=null;view='home';render();window.scrollTo(0,0);return;}
-          EOF_FILE
-
-      - name: Create project files (20)
-        run: |
-          cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
               wz.step++;rSetup();window.scrollTo(0,0);};}
           function applyMe(){const c=C();if(wz.mode==='site'){c.siteId=wz.site||'compound';c.pin=wz.pin||'';c.meId=null;if(c.notifOn==null)c.notifOn=true;save();return;}const nm=wz.name.trim();if(!nm)return;c.myName=nm;
             if(wz.mode==='pm'){c.meId=null;save();return;}c.myTeam=wz.team;
@@ -1076,14 +1076,14 @@ jobs:
               let info='';const k=$('efF').value,pidv=$('efP').value;
               if(ty!=='swap'&&k){const to=$('efT').value&&$('efT').value>=k?$('efT').value:k;const n=absSlots({p1:pidv,from:k,to}).length;info=`<div class="muted" style="margin-top:6px">${n?`${t('leaveSlots')}: ${n}`:t('noSlots')}</div>`;}
               if(ty==='swap'){const p1=P(pidv),p2=P($('efP2').value);if(p1&&p2&&k){const s=teamShift(teamAt(p2,k),k);
-                if(s==='O')info=`<div class="muted" style="margin-top:6px">${esc(pName(p2.id))}: ${t('noShiftThatDay')}</div>`;else info=`<div class="muted" style="margin-top:6px">${esc(pName(p1.id))} → ${ICO[s]} ${t(s)} ${fmtK(k)}</div>`+confBox(conflicts(p1.id,k,s));
-                const b=$('efB').value;if(b){const s2=teamShift(teamAt(p1,b),b);if(s2!=='O')info+=`<div class="muted" style="margin-top:6px">${esc(pName(p2.id))} → ${ICO[s2]} ${t(s2)} ${fmtK(b)}</div>`+confBox(conflicts(p2.id,b,s2));}}}
-              $('efInfo').innerHTML=info;};
           EOF_FILE
 
       - name: Create project files (21)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+                if(s==='O')info=`<div class="muted" style="margin-top:6px">${esc(pName(p2.id))}: ${t('noShiftThatDay')}</div>`;else info=`<div class="muted" style="margin-top:6px">${esc(pName(p1.id))} → ${ICO[s]} ${t(s)} ${fmtK(k)}</div>`+confBox(conflicts(p1.id,k,s));
+                const b=$('efB').value;if(b){const s2=teamShift(teamAt(p1,b),b);if(s2!=='O')info+=`<div class="muted" style="margin-top:6px">${esc(pName(p2.id))} → ${ICO[s2]} ${t(s2)} ${fmtK(b)}</div>`+confBox(conflicts(p2.id,b,s2));}}}
+              $('efInfo').innerHTML=info;};
             $('panel').querySelectorAll('[data-eft]').forEach(b=>b.onclick=()=>{if(b.dataset.eft==='callout'){slotForm(null,$('efF').value);return;}ty=b.dataset.eft;$('panel').querySelectorAll('[data-eft]').forEach(x=>x.classList.toggle('on',x===b));upd();});
             ['efP','efF','efT','efP2','efB'].forEach(id=>$(id).addEventListener('change',upd));$('efC').onclick=closeSheet;
             $('efOk').onclick=()=>{const p1=$('efP').value,f=$('efF').value;if(!p1||!f)return;const note=$('efN').value.trim();let e;
@@ -1120,14 +1120,14 @@ jobs:
               else pickCover(v.k,v.ty,v.tm,v.si,null,back||again);};}
           // ================= WARNINGS =================
           function warnForm(pid){const sug=p=>{const ws=warnsOf(p);if(!ws.length)return 'verbal';const lv=Math.max(...ws.map(w=>WL.indexOf(w.type)));return WL[Math.min(3,lv+1)];};
-            openSheet(`<h3>⚠️ ${t('addWarn').replace('+ ','')}</h3><label>${t('person')}</label><select id="wP">${personOpts(isMember()&&meP()?C().meId:pid,isMember()&&meP()?personList().filter(x=>x.id===C().meId):null)}</select><div id="wSug" class="muted" style="margin-top:6px"></div>
-            <label>${t('type')}</label><div class="tabs" id="wTy">${WL.map(w=>`<button data-wt="${w}">${t('w_'+w)}</button>`).join('')}</div>
-            <label>${t('date')}</label><input type="date" id="wD" value="${ymd(now)}"><label>${t('reason')}</label><textarea id="wR" style="min-height:60px"></textarea>
           EOF_FILE
 
       - name: Create project files (22)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+            openSheet(`<h3>⚠️ ${t('addWarn').replace('+ ','')}</h3><label>${t('person')}</label><select id="wP">${personOpts(isMember()&&meP()?C().meId:pid,isMember()&&meP()?personList().filter(x=>x.id===C().meId):null)}</select><div id="wSug" class="muted" style="margin-top:6px"></div>
+            <label>${t('type')}</label><div class="tabs" id="wTy">${WL.map(w=>`<button data-wt="${w}">${t('w_'+w)}</button>`).join('')}</div>
+            <label>${t('date')}</label><input type="date" id="wD" value="${ymd(now)}"><label>${t('reason')}</label><textarea id="wR" style="min-height:60px"></textarea>
             <div id="wDed"><label>${t('deduct')}</label><div class="row"><input type="number" inputmode="decimal" id="wV" placeholder="${t('value')}"><select id="wU"><option value="days">${t('dedDays')}</option><option value="amount">${t('dedAmount')}</option></select></div></div>
             <div class="btns"><button class="btn pri" id="wOk">${t('save')}</button><button class="btn" id="wC">${t('cancel')}</button></div>`);
             let wt='verbal';const setT=x=>{wt=x;$('wTy').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.wt===x));};
@@ -1165,14 +1165,14 @@ jobs:
             if(!logSel){v.innerHTML=`<div class="empty-msg">${t('nothing')}</div>`;return;}const ar=L()==='ar';
             const id=shiftId(logSel.date,logSel.type);if(!S.logs[id])S.logs[id]={recv:null,hand:null,cardNote:'',vis:false,wrk:false,notes:'',inc:[]};const g=S.logs[id];
             const tm=shiftTimes(logSel.date,logSel.type),isCur=now>=tm.s&&now<tm.e;
-            let h=`<div class="shnav"><button class="btn" id="lP">${ar?'›':'‹'}</button><div class="mid"><b>${ICO[logSel.type]} ${t(logSel.type)} — ${fmt(logSel.date)}</b><span class="muted">${isCur?t('current')+' · ':''}${t('work')} ${hm(tm.st)}–${hm(tm.st+720)}</span></div><button class="btn" id="lN">${ar?'‹':'›'}</button></div>`;
-            if(isCur&&logReminderActive(logSel))h+=`<div class="alert">${t('logReminder')}</div>`;
-            const mmF=()=>(g.recv!=null&&g.hand!=null&&g.recv!==g.hand)||(g.recv!=null&&g.recv!==+C().cards);
           EOF_FILE
 
       - name: Create project files (23)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+            let h=`<div class="shnav"><button class="btn" id="lP">${ar?'›':'‹'}</button><div class="mid"><b>${ICO[logSel.type]} ${t(logSel.type)} — ${fmt(logSel.date)}</b><span class="muted">${isCur?t('current')+' · ':''}${t('work')} ${hm(tm.st)}–${hm(tm.st+720)}</span></div><button class="btn" id="lN">${ar?'‹':'›'}</button></div>`;
+            if(isCur&&logReminderActive(logSel))h+=`<div class="alert">${t('logReminder')}</div>`;
+            const mmF=()=>(g.recv!=null&&g.hand!=null&&g.recv!==g.hand)||(g.recv!=null&&g.recv!==+C().cards);
             h+=`<div class="card"><h3>🪪 ${t('cards')} <span class="muted">${t('total')}: ${C().cards}</span></h3><div class="row"><div><label>${t('received')}</label><input type="number" inputmode="numeric" id="fRecv" value="${g.recv==null?'':g.recv}" placeholder="${C().cards}"></div><div><label>${t('handed')}</label><input type="number" inputmode="numeric" id="fHand" value="${g.hand==null?'':g.hand}" placeholder="${C().cards}"></div></div>
               <div class="btns"><button class="btn sm" id="fAll">✓ ${t('received')} = ${C().cards}</button><button class="btn sm" id="fAllH">✓ ${t('handed')} = ${C().cards}</button></div>
               <div id="mmBox" style="display:${mmF()?'block':'none'}"><div class="alert" style="margin:10px 0 0">${t('mismatch')}</div><label>${t('mismatchNote')}</label><input id="fCN" value="${esc(g.cardNote)}"></div></div>`;
@@ -1195,22 +1195,23 @@ jobs:
           // ================= REPORTS =================
           let repSub='sheet',repMonth=null,sheetTeam='all',sheetSite='all',repOut='';
           let rp={per:'this',from:'',to:'',sec:{shifts:true,inc:true,cards:true,logs:true,notes:true,team:true,warn:true,uni:true,train:true,stock:true,evals:true}};
-          function monthRow(p,A,B){const td=ymd(now);if(B>td)B=td;if(B<A)return{list:[],d:0,n:0,total:0,abs:0,leave:0,extra:0,w:0};const list=shiftsOf(p.id,A,B);const d=list.filter(x=>x.type==='D').length,n=list.filter(x=>x.type==='N').length;
+          function monthPlan(p,A,B){let n=0;kRange(A,B).forEach(k=>{if(employedOn(p,k)&&teamShift(teamAt(p,k),k)!=='O')n++;});return n;}
+          function monthRow(p,A,B){const plan=monthPlan(p,A,B);const td=ymd(now);if(B>td)B=td;if(B<A)return{list:[],d:0,n:0,total:0,abs:0,leave:0,extra:0,w:0,plan};const list=shiftsOf(p.id,A,B);const d=list.filter(x=>x.type==='D').length,n=list.filter(x=>x.type==='N').length;
             let abs=0,leave=0;kRange(A,B).forEach(k=>{if(!employedOn(p,k))return;const a=absentOn(p.id,k);if(!a)return;if(a.type==='leave')leave++;else if(p.role!=='res'&&teamShift(teamAt(p,k),k)!=='O')abs++;});
-            const extra=list.filter(x=>x.kind!=='base').length;const w=S.warns.filter(x=>x.p===p.id&&x.date>=A&&x.date<=B).length;return{list,d,n,total:d+n,abs,leave,extra,w};}
+            const extra=list.filter(x=>x.kind!=='base').length;const w=S.warns.filter(x=>x.p===p.id&&x.date>=A&&x.date<=B).length;return{list,d,n,total:d+n,abs,leave,extra,w,plan};}
           function sheetPeople(A,B){if(isMember()&&meP())return [meP()];return people().filter(p=>startOf(p)<=B&&!(p.left&&p.left<A)&&(sheetTeam==='all'||teamAt(p,B)===+sheetTeam)&&(sheetSite==='all'||siteAt(p,B)===sheetSite||siteAt(p,B)==='both')).sort((a,b)=>teamAt(a,B)-teamAt(b,B)||SO(a)-SO(b)||RO[a.role]-RO[b.role]);}
           function rRep(){const v=$('v-rep');const ar=L()==='ar';let h=`<div class="tabs">${[['sheet','📅 '+t('sheet')],['text','📄 '+t('textRep')]].map(([k,l])=>`<button data-rs="${k}" class="${repSub===k?'on':''}">${l}</button>`).join('')}</div>`;
             if(repSub==='sheet'){if(!repMonth)repMonth=new Date(now.getFullYear(),now.getMonth(),1);const A=ymd(repMonth),B=ymd(new Date(repMonth.getFullYear(),repMonth.getMonth()+1,0));
               h+=`<div class="card"><div class="mnav"><button class="btn" id="smP">${ar?'›':'‹'}</button><b>${t('actual')} — ${MONTHS[L()][repMonth.getMonth()]} ${repMonth.getFullYear()}</b><button class="btn" id="smN">${ar?'‹':'›'}</button></div>
-              <div class="tabs" style="${isMember()?'display:none':''}">${[['all',t('all')],['0',teamName(0)],['1',teamName(1)],['2',teamName(2)]].map(([k,l])=>`<button data-st="${k}" class="${sheetTeam===k?'on':''}">${esc(l)}</button>`).join('')}</div>
-              <div class="tabs" style="${isMember()?'display:none':''}">${[['all','📍 '+t('allSites')],...C().sites.map(x=>[x.id,'📍 '+x.name])].map(([k,l])=>`<button data-ss="${k}" class="${sheetSite===k?'on':''}">${esc(l)}</button>`).join('')}</div>
-              <div class="scrollx"><table class="tbl"><tr><th>${t('name')}</th><th>${t('site')}</th><th>${t('dayC')}</th><th>${t('nightC')}</th><th>${t('total')}</th><th>${t('hours')}</th><th>${t('absC')}</th><th>${t('leaveC')}</th><th>${t('extraC')}</th><th>${t('warnC')}</th></tr>`;
           EOF_FILE
 
       - name: Create project files (24)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
-              let tot=0;sheetPeople(A,B).forEach(p=>{const r=monthRow(p,A,B);tot+=r.total;h+=`<tr data-pid="${p.id}"><td>${esc(pName(p.id))}${p.role==='res'?' <span class="tag res">'+t('reserve')+'</span>':''}</td><td>${esc(siteName(siteAt(p,B)))}</td><td>${r.d}</td><td>${r.n}</td><td><b>${r.total}</b></td><td>${r.total*12}</td><td>${r.abs||''}</td><td>${r.leave||''}</td><td>${r.extra||''}</td><td>${r.w||''}</td></tr>`;});
+              <div class="tabs" style="${isMember()?'display:none':''}">${[['all',t('all')],['0',teamName(0)],['1',teamName(1)],['2',teamName(2)]].map(([k,l])=>`<button data-st="${k}" class="${sheetTeam===k?'on':''}">${esc(l)}</button>`).join('')}</div>
+              <div class="tabs" style="${isMember()?'display:none':''}">${[['all','📍 '+t('allSites')],...C().sites.map(x=>[x.id,'📍 '+x.name])].map(([k,l])=>`<button data-ss="${k}" class="${sheetSite===k?'on':''}">${esc(l)}</button>`).join('')}</div>
+              <div class="scrollx"><table class="tbl"><tr><th>${t('name')}</th><th>${t('site')}</th><th>${t('planC')}</th><th>${t('dayC')}</th><th>${t('nightC')}</th><th>${t('total')}</th><th>${t('hours')}</th><th>${t('absC')}</th><th>${t('leaveC')}</th><th>${t('extraC')}</th><th>${t('warnC')}</th></tr>`;
+              let tot=0;sheetPeople(A,B).forEach(p=>{const r=monthRow(p,A,B);tot+=r.total;h+=`<tr data-pid="${p.id}"><td>${esc(pName(p.id))}${p.role==='res'?' <span class="tag res">'+t('reserve')+'</span>':''}</td><td>${esc(siteName(siteAt(p,B)))}</td><td>${r.plan}</td><td>${r.d}</td><td>${r.n}</td><td><b>${r.total}</b></td><td>${r.total*12}</td><td>${r.abs||''}</td><td>${r.leave||''}</td><td>${r.extra||''}</td><td>${r.w||''}</td></tr>`;});
               h+=`</table></div><div class="btns"><button class="btn pri" id="smPr">${t('print')}</button><button class="btn" id="smSh">${t('share')}</button></div></div>`;
               v.innerHTML=h;bindCommon(v);
               $('smP').onclick=()=>{repMonth=new Date(repMonth.getFullYear(),repMonth.getMonth()-1,1);rRep();};$('smN').onclick=()=>{repMonth=new Date(repMonth.getFullYear(),repMonth.getMonth()+1,1);rRep();};
@@ -1230,19 +1231,19 @@ jobs:
             v.querySelectorAll('[data-rs]').forEach(b=>b.onclick=()=>{repSub=b.dataset.rs;rRep();});}
           const docHead=title=>`<!DOCTYPE html><html lang="${L()}" dir="${L()==='ar'?'rtl':'ltr'}"><head><meta charset="utf-8"><title>${esc(title)}</title><style>@page{size:A4;margin:14mm}body{font-family:'Noto Naskh Arabic','Noto Sans Arabic',Arial,sans-serif;color:#000;font-size:12px}h1{font-size:17px;margin:0 0 4px;text-align:center}.sub{text-align:center;color:#444;margin-bottom:12px}table{width:100%;border-collapse:collapse}th,td{border:1px solid #444;padding:5px 4px;text-align:center}th{background:#e5e7eb}td:first-child,th:first-child{text-align:start}.sig{display:flex;justify-content:space-between;margin-top:40px}.sig div{width:40%;border-top:1px solid #000;text-align:center;padding-top:4px}pre{white-space:pre-wrap;font-family:inherit;font-size:12px;line-height:1.8}.tot td{font-weight:bold;background:#f3f4f6}</style></head><body>`;
           function sheetHtml(A,B){const ps=sheetPeople(A,B);const m=MONTHS[L()][parse(A).getMonth()]+' '+parse(A).getFullYear();
-            let h=docHead(t('sheet'))+`<h1>${t('actual')} — ${m}</h1><div class="sub">${sheetTeam==='all'?t('all'):esc(teamName(+sheetTeam))} · 📍${sheetSite==='all'?t('allSites'):esc(siteName(sheetSite))} · ${t('generated')}: ${fmt(now)}</div><table><tr><th>#</th><th>${t('name')}</th><th>${t('teamOf')}</th><th>${t('site')}</th><th>${t('dayC')}</th><th>${t('nightC')}</th><th>${t('total')}</th><th>${t('hours')}</th><th>${t('absC')}</th><th>${t('leaveC')}</th><th>${t('extraC')}</th><th>${t('warnC')}</th></tr>`;
-            let T0={d:0,n:0,t:0,a:0,l:0,x:0,w:0};ps.forEach((p,i)=>{const r=monthRow(p,A,B);T0.d+=r.d;T0.n+=r.n;T0.t+=r.total;T0.a+=r.abs;T0.l+=r.leave;T0.x+=r.extra;T0.w+=r.w;
-              h+=`<tr><td>${i+1}</td><td>${esc(pName(p.id))}${p.role==='sup'?' ★':p.role==='res'?' ('+t('reserve')+')':''}${p.left?' — '+t('leftOn')+' '+p.left:''}</td><td>${esc(teamName(teamAt(p,B)))}</td><td>${esc(siteName(siteAt(p,B)))}</td><td>${r.d}</td><td>${r.n}</td><td><b>${r.total}</b></td><td>${r.total*12}</td><td>${r.abs}</td><td>${r.leave}</td><td>${r.extra}</td><td>${r.w}</td></tr>`;});
-            h+=`<tr class="tot"><td></td><td>${t('total')}</td><td></td><td></td><td>${T0.d}</td><td>${T0.n}</td><td>${T0.t}</td><td>${T0.t*12}</td><td>${T0.a}</td><td>${T0.l}</td><td>${T0.x}</td><td>${T0.w}</td></tr></table><div class="sig"><div>${t('sign1')}</div><div>${t('sign2')}</div></div></body></html>`;return h;}
-          function sheetText(A,B){const m=MONTHS[L()][parse(A).getMonth()]+' '+parse(A).getFullYear();let o=`${t('actual')} — ${m}\n${'─'.repeat(20)}\n`;
-            sheetPeople(A,B).forEach(p=>{const r=monthRow(p,A,B);o+=`${pName(p.id)} (${siteName(siteAt(p,B))}): ${r.total} (${t('dayC')} ${r.d} · ${t('nightC')} ${r.n})${r.abs?' · '+t('absC')+' '+r.abs:''}${r.leave?' · '+t('leaveC')+' '+r.leave:''}${r.extra?' · '+t('extraC')+' '+r.extra:''}${r.w?' · ⚠️'+r.w:''}\n`;});return o;}
-          function personMonthHtml(p,A,B,r){const m=MONTHS[L()][parse(A).getMonth()]+' '+parse(A).getFullYear();
+            let h=docHead(t('sheet'))+`<h1>${t('actual')} — ${m}</h1><div class="sub">${sheetTeam==='all'?t('all'):esc(teamName(+sheetTeam))} · 📍${sheetSite==='all'?t('allSites'):esc(siteName(sheetSite))} · ${t('generated')}: ${fmt(now)}</div><table><tr><th>#</th><th>${t('name')}</th><th>${t('teamOf')}</th><th>${t('site')}</th><th>${t('planC')}</th><th>${t('dayC')}</th><th>${t('nightC')}</th><th>${t('total')}</th><th>${t('hours')}</th><th>${t('absC')}</th><th>${t('leaveC')}</th><th>${t('extraC')}</th><th>${t('warnC')}</th></tr>`;
+            let T0={p:0,d:0,n:0,t:0,a:0,l:0,x:0,w:0};ps.forEach((p,i)=>{const r=monthRow(p,A,B);T0.p+=r.plan;T0.d+=r.d;T0.n+=r.n;T0.t+=r.total;T0.a+=r.abs;T0.l+=r.leave;T0.x+=r.extra;T0.w+=r.w;
+              h+=`<tr><td>${i+1}</td><td>${esc(pName(p.id))}${p.role==='sup'?' ★':p.role==='res'?' ('+t('reserve')+')':''}${p.left?' — '+t('leftOn')+' '+p.left:''}</td><td>${esc(teamName(teamAt(p,B)))}</td><td>${esc(siteName(siteAt(p,B)))}</td><td>${r.plan}</td><td>${r.d}</td><td>${r.n}</td><td><b>${r.total}</b></td><td>${r.total*12}</td><td>${r.abs}</td><td>${r.leave}</td><td>${r.extra}</td><td>${r.w}</td></tr>`;});
+            h+=`<tr class="tot"><td></td><td>${t('total')}</td><td></td><td></td><td>${T0.p}</td><td>${T0.d}</td><td>${T0.n}</td><td>${T0.t}</td><td>${T0.t*12}</td><td>${T0.a}</td><td>${T0.l}</td><td>${T0.x}</td><td>${T0.w}</td></tr></table><div class="sig"><div>${t('sign1')}</div><div>${t('sign2')}</div></div></body></html>`;return h;}
           EOF_FILE
 
       - name: Create project files (25)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
-            let h=docHead(pName(p.id))+`<h1>${esc(pName(p.id))} — ${t('actual')}</h1><div class="sub">${esc(teamName(p.team))} · 📍${esc(siteName(curSite(p)))} · ${m}</div><table><tr><th>${t('dayC')}</th><th>${t('nightC')}</th><th>${t('total')}</th><th>${t('hours')}</th><th>${t('absC')}</th><th>${t('leaveC')}</th><th>${t('extraC')}</th></tr><tr><td>${r.d}</td><td>${r.n}</td><td><b>${r.total}</b></td><td>${r.total*12}</td><td>${r.abs}</td><td>${r.leave}</td><td>${r.extra}</td></tr></table><br>
+          function sheetText(A,B){const m=MONTHS[L()][parse(A).getMonth()]+' '+parse(A).getFullYear();let o=`${t('actual')} — ${m}\n${'─'.repeat(20)}\n`;
+            sheetPeople(A,B).forEach(p=>{const r=monthRow(p,A,B);o+=`${pName(p.id)} (${siteName(siteAt(p,B))}): ${r.total}/${r.plan} (${t('dayC')} ${r.d} · ${t('nightC')} ${r.n})${r.abs?' · '+t('absC')+' '+r.abs:''}${r.leave?' · '+t('leaveC')+' '+r.leave:''}${r.extra?' · '+t('extraC')+' '+r.extra:''}${r.w?' · ⚠️'+r.w:''}\n`;});return o;}
+          function personMonthHtml(p,A,B,r){const m=MONTHS[L()][parse(A).getMonth()]+' '+parse(A).getFullYear();
+            let h=docHead(pName(p.id))+`<h1>${esc(pName(p.id))} — ${t('actual')}</h1><div class="sub">${esc(teamName(p.team))} · 📍${esc(siteName(curSite(p)))} · ${m}</div><table><tr><th>${t('planC')}</th><th>${t('dayC')}</th><th>${t('nightC')}</th><th>${t('total')}</th><th>${t('hours')}</th><th>${t('absC')}</th><th>${t('leaveC')}</th><th>${t('extraC')}</th></tr><tr><td>${r.plan}</td><td>${r.d}</td><td>${r.n}</td><td><b>${r.total}</b></td><td>${r.total*12}</td><td>${r.abs}</td><td>${r.leave}</td><td>${r.extra}</td></tr></table><br>
             <table><tr><th>#</th><th>${t('date')}</th><th>${t('shiftT')}</th><th>${t('type')}</th></tr>`+r.list.map((x,i)=>`<tr><td>${i+1}</td><td>${fmt(parse(x.k))}</td><td>${t(x.type)}</td><td>${t('kind_'+x.kind)}</td></tr>`).join('')+`</table><div class="sig"><div>${t('sign1')}</div><div>${t('sign2')}</div></div></body></html>`;return h;}
           const textHtml=txt=>docHead(t('report'))+`<pre>${esc(txt)}</pre></body></html>`;
           function range(){let a,b;if(rp.per==='this'){a=new Date(now.getFullYear(),now.getMonth(),1);b=new Date(now.getFullYear(),now.getMonth()+1,0);}else if(rp.per==='last'){a=new Date(now.getFullYear(),now.getMonth()-1,1);b=new Date(now.getFullYear(),now.getMonth(),0);}else{a=parse(rp.from||ymd(now));b=parse(rp.to||ymd(now));if(b<a)[a,b]=[b,a];}return[a,b];}
@@ -1269,14 +1270,14 @@ jobs:
           const ymOf=d=>d.getFullYear()+'-'+pad(d.getMonth()+1);
           const addMonth=(m,n)=>{const d=new Date(+m.slice(0,4),+m.slice(5,7)-1+n,1);return ymOf(d);};
           function gradeKey(s){s=+s;return s<50?'g_weak':s<65?'g_ok':s<75?'g_good':s<85?'g_vgood':'g_exc';}
-          function gradeTag(s){const k=gradeKey(s);const st={g_weak:'background:var(--dangerBg);color:var(--danger)',g_ok:'background:var(--nightBg);color:var(--night)',g_good:'background:var(--dayBg);color:var(--day)',g_vgood:'background:var(--card);color:var(--accent)',g_exc:'background:var(--offBg);color:var(--off)'}[k];return `<span class="pill" style="${st}">${s}% · ${t(k)}</span>`;}
-          function curSlotNow(){const k=ymd(now),tm=mins(C().start),m=now.getHours()*60+now.getMinutes();if(m>=tm&&m<tm+720)return{k,ty:'D'};if(m>=tm+720)return{k,ty:'N'};return{k:kAdd(k,-1),ty:'N'};}
-          function kpiGrid(){const k=ymd(now),cs=curSlotNow(),si=slotInfo(cs.k,cs.ty);
           EOF_FILE
 
       - name: Create project files (26)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+          function gradeTag(s){const k=gradeKey(s);const st={g_weak:'background:var(--dangerBg);color:var(--danger)',g_ok:'background:var(--nightBg);color:var(--night)',g_good:'background:var(--dayBg);color:var(--day)',g_vgood:'background:var(--card);color:var(--accent)',g_exc:'background:var(--offBg);color:var(--off)'}[k];return `<span class="pill" style="${st}">${s}% · ${t(k)}</span>`;}
+          function curSlotNow(){const k=ymd(now),tm=mins(C().start),m=now.getHours()*60+now.getMinutes();if(m>=tm&&m<tm+720)return{k,ty:'D'};if(m>=tm+720)return{k,ty:'N'};return{k:kAdd(k,-1),ty:'N'};}
+          function kpiGrid(){const k=ymd(now),cs=curSlotNow(),si=slotInfo(cs.k,cs.ty);
             const absent=S.events.filter(e=>e.type==='absence'&&e.from<=k&&e.to>=k).length,leave=S.events.filter(e=>e.type==='leave'&&e.from<=k&&e.to>=k).length;
             const sh=shortDays(k,kAdd(k,7)).length,al=dueList().length;
             const box=(n,l,bad,go)=>`<div class="kpi" ${go?`data-go="${go}" style="cursor:pointer"`:''}><b class="${bad?'bad':''}">${n}</b><span>${l}</span></div>`;
@@ -1307,16 +1308,16 @@ jobs:
             const row=x=>`<div class="item"><div class="h"><span>📌 ${esc(x.text)}</span><span style="white-space:nowrap">${x.done?'':`<button class="btn sm pri" data-ndone="${x.id}">✓</button> `}<button class="btn sm dang" data-ndel="${x.id}">✕</button></span></div><div class="b">${fmt(parse(x.date))} ${x.time||''}</div></div>`;
             openSheet(`<h3>🔔 ${t('notes2')}</h3><div class="item"><label>${t('noteText')}</label><input id="nT"><div class="row"><div><label>${t('date')}</label><input type="date" id="nD" value="${k}"></div><div><label>${t('time')}</label><input type="time" id="nH" value="09:00"></div></div><button class="btn pri full" id="nA">${t('addNote')}</button></div>`+
               (due.length?`<div class="sec">${t('due')}</div>`+due.map(row).join(''):'')+(up.length?`<div class="sec">${t('upcomingN')}</div>`+up.map(row).join(''):'')+(dn.length?`<div class="sec">${t('doneN')}</div>`+dn.map(row).join(''):'')+(!S.notes.length?`<div class="empty-msg">${t('noNotes2')}</div>`:'')+`<button class="btn full" id="nC">${t('close')}</button>`);
-            $('nC').onclick=()=>{closeSheet();render();};
-            $('nA').onclick=()=>{const tx=$('nT').value.trim();if(!tx){$('nT').focus();return;}S.notes.push({id:uid(),text:tx,date:$('nD').value||k,time:$('nH').value||'',done:false});save();toast(t('saved'));notesSheet();updBell();};
-            $('panel').querySelectorAll('[data-ndone]').forEach(b=>b.onclick=()=>{const n=S.notes.find(x=>x.id===b.dataset.ndone);if(n)n.done=true;save();notesSheet();updBell();});
-            $('panel').querySelectorAll('[data-ndel]').forEach(b=>b.onclick=()=>{S.notes=S.notes.filter(x=>x.id!==b.dataset.ndel);save();notesSheet();updBell();});}
-          // ---- training ----
           EOF_FILE
 
       - name: Create project files (27)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+            $('nC').onclick=()=>{closeSheet();render();};
+            $('nA').onclick=()=>{const tx=$('nT').value.trim();if(!tx){$('nT').focus();return;}S.notes.push({id:uid(),text:tx,date:$('nD').value||k,time:$('nH').value||'',done:false});save();toast(t('saved'));notesSheet();updBell();};
+            $('panel').querySelectorAll('[data-ndone]').forEach(b=>b.onclick=()=>{const n=S.notes.find(x=>x.id===b.dataset.ndone);if(n)n.done=true;save();notesSheet();updBell();});
+            $('panel').querySelectorAll('[data-ndel]').forEach(b=>b.onclick=()=>{S.notes=S.notes.filter(x=>x.id!==b.dataset.ndel);save();notesSheet();updBell();});}
+          // ---- training ----
           function allTrainings(){const o=[];S.trainings.forEach(tr=>tr.items.forEach(it=>o.push({date:it.date,team:it.team,time:tr.time,tid:tr.id})));return o.sort((a,b)=>a.date<b.date?-1:1);}
           const trainingsOn=k=>allTrainings().filter(x=>x.date===k);
           function trainPlan(start){return [0,1,2].map(tm=>{let k=start;for(let i=0;i<14;i++){if(teamShift(tm,kAdd(k,-1))==='N'&&teamShift(tm,k)==='O')return{team:tm,date:k};k=kAdd(k,1);}return{team:tm,date:start};}).sort((a,b)=>a.date<b.date?-1:1);}
@@ -1346,16 +1347,16 @@ jobs:
             $('shC').onclick=closeSheet;
             $('shOk').onclick=()=>{const lines=its.map(it=>({it:it.id,q:[0,1,2].map(ix=>Math.max(0,parseInt($('panel').querySelector(`[data-q="${it.id}|${ix}"]`).value,10)||0))})).filter(l=>l.q.some(x=>x>0));
               if(!lines.length){toast(t('totalQ'));return;}const sh={id:uid(),date:$('shD').value||ymd(now),lines,note:$('shN').value.trim()};S.ships.push(sh);save();
-              openSheet(`<h3>✓ ${t('saved')}</h3><pre class="rep">${esc(shipMsg(sh))}</pre><div class="btns"><button class="btn" id="smC">${t('copy')}</button><button class="btn" id="smS">${t('share')}</button></div><button class="btn pri full" id="smX">${t('close')}</button>`);
-              $('smC').onclick=()=>copyText(shipMsg(sh));$('smS').onclick=()=>shareText(shipMsg(sh));$('smX').onclick=()=>{closeSheet();render();};};}
-          // ---- admin view ----
-          let adminSub='train',evalM=null,eomM=null;
-          function eligibleFor(m){const act=activePeople();let set=[];S.eom.filter(x=>x.m<m).sort((a,b)=>a.m<b.m?-1:1).forEach(w=>{set.push(w.p);if(act.every(p=>set.includes(p.id)))set=[];});
           EOF_FILE
 
       - name: Create project files (28)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+              openSheet(`<h3>✓ ${t('saved')}</h3><pre class="rep">${esc(shipMsg(sh))}</pre><div class="btns"><button class="btn" id="smC">${t('copy')}</button><button class="btn" id="smS">${t('share')}</button></div><button class="btn pri full" id="smX">${t('close')}</button>`);
+              $('smC').onclick=()=>copyText(shipMsg(sh));$('smS').onclick=()=>shareText(shipMsg(sh));$('smX').onclick=()=>{closeSheet();render();};};}
+          // ---- admin view ----
+          let adminSub='train',evalM=null,eomM=null;
+          function eligibleFor(m){const act=activePeople();let set=[];S.eom.filter(x=>x.m<m).sort((a,b)=>a.m<b.m?-1:1).forEach(w=>{set.push(w.p);if(act.every(p=>set.includes(p.id)))set=[];});
             let el=act.filter(p=>!set.includes(p.id));const reset=!el.length;if(reset)el=act;return{el,reset};}
           function rAdmin(){const v=$('v-admin');if(!evalM)evalM=ymOf(now);if(!eomM)eomM=ymOf(now);const ar=L()==='ar';
             let h=`<div class="tabs">${[['train','🎓 '+t('train')],['stock','📦 '+t('stock')],['evals','⭐ '+t('evals')],['eom','🏆 '+t('eom')],['notes','🔔 '+t('notes2')]].map(([k,l])=>`<button data-as="${k}" class="${adminSub===k?'on':''}">${l}</button>`).join('')}</div>`;
@@ -1380,15 +1381,15 @@ jobs:
             v.querySelectorAll('[data-as]').forEach(b=>b.onclick=()=>{adminSub=b.dataset.as;rAdmin();});
             v.querySelectorAll('[data-mn]').forEach(b=>b.onclick=()=>{const[id,n]=b.dataset.mn.split('|');if(id==='ev')evalM=addMonth(evalM,+n);else eomM=addMonth(eomM,+n);rAdmin();});
             if($('aTG'))$('aTG').onclick=trainForm;if($('aNS'))$('aNS').onclick=shipForm;if($('aNo'))$('aNo').onclick=notesSheet;
-            v.querySelectorAll('[data-trdel]').forEach(b=>b.onclick=()=>confirmBox(t('confirmDel'),()=>{S.trainings=S.trainings.filter(x=>x.id!==b.dataset.trdel);save();rAdmin();}));
-            v.querySelectorAll('[data-trcp]').forEach(b=>b.onclick=()=>copyText(trainMsg(S.trainings.find(x=>x.id===b.dataset.trcp))));
-            v.querySelectorAll('[data-trsh]').forEach(b=>b.onclick=()=>shareText(trainMsg(S.trainings.find(x=>x.id===b.dataset.trsh))));
-            v.querySelectorAll('[data-shsh]').forEach(b=>b.onclick=()=>shareText(shipMsg(S.ships.find(x=>x.id===b.dataset.shsh))));
           EOF_FILE
 
       - name: Create project files (29)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+            v.querySelectorAll('[data-trdel]').forEach(b=>b.onclick=()=>confirmBox(t('confirmDel'),()=>{S.trainings=S.trainings.filter(x=>x.id!==b.dataset.trdel);save();rAdmin();}));
+            v.querySelectorAll('[data-trcp]').forEach(b=>b.onclick=()=>copyText(trainMsg(S.trainings.find(x=>x.id===b.dataset.trcp))));
+            v.querySelectorAll('[data-trsh]').forEach(b=>b.onclick=()=>shareText(trainMsg(S.trainings.find(x=>x.id===b.dataset.trsh))));
+            v.querySelectorAll('[data-shsh]').forEach(b=>b.onclick=()=>shareText(shipMsg(S.ships.find(x=>x.id===b.dataset.shsh))));
             v.querySelectorAll('[data-shdel]').forEach(b=>b.onclick=()=>confirmBox(t('confirmDel'),()=>{S.ships=S.ships.filter(x=>x.id!==b.dataset.shdel);save();rAdmin();}));
             v.querySelectorAll('[data-itm]').forEach(i=>i.onchange=()=>{const v2=i.value.trim();if(v2){C().items[+i.dataset.itm].name=v2;save();toast(t('saved'));}});
             v.querySelectorAll('[data-itmd]').forEach(b=>b.onclick=()=>confirmBox(t('confirmDel'),()=>{C().items.splice(+b.dataset.itmd,1);save();rAdmin();}));
@@ -1421,12 +1422,12 @@ jobs:
             const id=d.k+'_'+d.ty,g=S.logs[id]||{};h+=`<button class="btn pri full" data-log="${id}">📝 ${t('openLog')}</button>`;
             v.innerHTML=h;bindCommon(v);bindDue(v);v.querySelectorAll('[data-rem]').forEach(b=>b.onclick=()=>{S.remDone[b.dataset.rem]=Date.now();save();rHome();});}
           function rCheck(){const v=$('v-check'),k=slotKey(),d=dutyNow();if(!S.checks[k])S.checks[k]={};if(!S.attend[k])S.attend[k]={};const ck=S.checks[k],at=S.attend[k];
-            let h=`<div class="card"><h3>${t('ckTitle')} <span class="muted">${ICO[d.ty]} ${esc(teamFull(d.team))}</span></h3>`+ckItems().map(i=>{const x=ck[i.id]||{};return `<div class="tl" style="flex-wrap:wrap"><span>${esc(i.name)}</span><span style="display:flex;gap:6px"><button class="btn sm ${x.ok===true?'pri':''}" data-ck="${i.id}" data-v="1">✓</button><button class="btn sm ${x.ok===false?'dang':''}" data-ck="${i.id}" data-v="0">✗</button></span>${x.ok===false?`<input data-ckn="${i.id}" placeholder="${t('ckNote')}" value="${esc(x.note||'')}" style="margin-top:6px">`:''}</div>`;}).join('')+'</div>';
           EOF_FILE
 
       - name: Create project files (30)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+            let h=`<div class="card"><h3>${t('ckTitle')} <span class="muted">${ICO[d.ty]} ${esc(teamFull(d.team))}</span></h3>`+ckItems().map(i=>{const x=ck[i.id]||{};return `<div class="tl" style="flex-wrap:wrap"><span>${esc(i.name)}</span><span style="display:flex;gap:6px"><button class="btn sm ${x.ok===true?'pri':''}" data-ck="${i.id}" data-v="1">✓</button><button class="btn sm ${x.ok===false?'dang':''}" data-ck="${i.id}" data-v="0">✗</button></span>${x.ok===false?`<input data-ckn="${i.id}" placeholder="${t('ckNote')}" value="${esc(x.note||'')}" style="margin-top:6px">`:''}</div>`;}).join('')+'</div>';
             h+=`<div class="card"><h3>${t('attTitle')}</h3>`+siteCrew().map(p=>`<div class="tl"><span>${p.role==='sup'?'★ ':''}${esc(pName(p.id))}${p.role==='res'?' <span class="tag res">'+t('reserve')+'</span>':''}</span><span style="display:flex;gap:6px"><button class="btn sm ${at[p.id]===true?'pri':''}" data-att="${p.id}" data-v="1">✓</button><button class="btn sm ${at[p.id]===false?'dang':''}" data-att="${p.id}" data-v="0">✗</button></span></div>`).join('')+'</div>';
             v.innerHTML=h;
             v.querySelectorAll('[data-ck]').forEach(b=>b.onclick=()=>{const id=b.dataset.ck;ck[id]=Object.assign(ck[id]||{},{ok:b.dataset.v==='1'});save();rCheck();});
@@ -1455,25 +1456,38 @@ jobs:
             const dec=Math.asin(Math.sin(lam*R)*Math.sin(23.4397*R));const cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*Math.sin(dec))/(Math.cos(lat*R)*Math.cos(dec));
             const w=Math.acos(Math.max(-1,Math.min(1,cw)))/R;const toMin=jd=>{const t=new Date((jd-2440587.5)*864e5);return t.getHours()*60+t.getMinutes();};
             return{rise:toMin(Jt-w/360),set:toMin(Jt+w/360)};}
-          function notifTypes(){const c=C();return Object.assign({fp:true,locks:true,lights:true,logs:true,notes:true},c.notifTypes||{});}
-          function reminders(A,B){const out=[],nt=notifTypes(),c=C();const at=(k,m)=>dayStart(parse(k)).getTime()+m*6e4;
-            const tm=(ms)=>{const d=new Date(ms),m=d.getHours()*60+d.getMinutes(),st=mins(c.start);let k=ymd(d),ty='D';if(m>=st+720)ty='N';else if(m<st){ty='N';k=kAdd(k,-1);}return teamOn(parse(k),ty);};
-            const add=(kind,ms,ico,title,body)=>{if(ms>=A&&ms<=B)out.push({kind,key:kind+'_'+ymd(new Date(ms))+'_'+new Date(ms).getHours(),at:ms,title:ico+' '+title,body});};
-            for(let k=ymd(new Date(A-864e5));k<=ymd(new Date(B));k=kAdd(k,1)){
-              ['D','N'].forEach(ty=>{const st=mins(c.start)+(ty==='N'?720:0),team=teamOn(parse(k),ty),tl=teamFull(team);
-                if(nt.fp)add('fp',at(k,mins(c.fpStart)+(ty==='N'?720:0)),'👆',t('rFp'),tl+' · '+hm(mins(c.fpStart)+(ty==='N'?720:0))+'–'+hm(mins(c.fpEnd)+(ty==='N'?720:0)));
-                if(nt.locks){add('locksStart',at(k,st+5),'🔑',t('rLocksS'),tl);add('locksEnd',at(k,st+720-15),'🔑',t('rLocksE'),tl);}});
-              const su=sunTimes(k);
-              if(nt.lights){add('lightsOn',at(k,su.set),'💡',t('rLightOn'),t('rSunset')+' '+hm(su.set));add('lightsOff',at(k,su.rise),'💡',t('rLightOff'),t('rSunrise')+' '+hm(su.rise));}
-              if(nt.logs)add('logs',at(k,mins(c.logFrom)),'📒',t('rLogs'),c.logFrom+' – '+c.logTo);}
-            if(nt.notes)S.notes.filter(x=>!x.done).forEach(x=>{const ms=at(x.date,mins(x.time||'09:00'));if(ms>=A&&ms<=B)out.push({kind:'note',key:'note_'+x.id,at:ms,title:'📌 '+x.text,body:fmtK(x.date)+' '+(x.time||'')});});
-            out.forEach(r=>{if(r.kind!=='note'&&r.body.indexOf(t('teamWord'))<0)r.body+=' · '+teamFull(tm(r.at));});
-            return out.sort((a,b)=>a.at-b.at);}
+          function notifTypes(){const c=C();return Object.assign({fp:true,locks:true,lights:true,logs:true,notes:true,pre:true,short:true,train:true,evals:true,stock:true},c.notifTypes||{});}
+          function notifKinds(){return isSite()?['fp','locks','lights','logs','notes']:isPM()?['train','evals','stock','notes']:C().mode==='sup'?['pre','fp','locks','lights','logs','short','notes']:['pre','fp','locks','lights','logs','notes'];}
+          function reminders(A,B){const out=[],nt=notifTypes(),c=C(),site=isSite(),pm=isPM(),sup=c.mode==='sup';const at=(k,m)=>dayStart(parse(k)).getTime()+m*6e4;
+            const slotAt=(ms)=>{const d=new Date(ms),m=d.getHours()*60+d.getMinutes(),st=mins(c.start);let k=ymd(d),ty='D';if(m>=st+720)ty='N';else if(m<st){ty='N';k=kAdd(k,-1);}return{k,ty};};
+            const tm=(ms)=>{const s0=slotAt(ms);return teamOn(parse(s0.k),s0.ty);};
+            const add=(kind,ms,ico,title,body,sfx)=>{if(ms>=A&&ms<=B)out.push({kind,key:kind+'_'+ymd(new Date(ms))+'_'+new Date(ms).getHours()+(sfx?'_'+sfx:''),at:ms,title:ico+' '+title,body});};
+            const k0=ymd(new Date(A-2*864e5)),k1=ymd(new Date(B));
           EOF_FILE
 
       - name: Create project files (31)
         run: |
           cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
+            // personal modes: only my own shifts (member/sup); PM: no shift reminders
+            let mine=null;if(!site){mine=new Set();if(!pm){const me=meP();
+              if(me)shiftsOf(me.id,k0,k1).forEach(x=>mine.add(x.k+'_'+x.type));
+              else for(let k=k0;k<=k1;k=kAdd(k,1))['D','N'].forEach(ty=>{if(teamOn(parse(k),ty)===c.myTeam)mine.add(k+'_'+ty);});}}
+            const on=(k,ty)=>!mine||mine.has(k+'_'+ty);const onAt=ms=>{const s0=slotAt(ms);return on(s0.k,s0.ty);};
+            if(!pm)for(let k=ymd(new Date(A-864e5));k<=k1;k=kAdd(k,1)){
+              ['D','N'].forEach(ty=>{if(!on(k,ty))return;const st=mins(c.start)+(ty==='N'?720:0),team=teamOn(parse(k),ty),tl=teamFull(team);
+                if(!site&&nt.pre)add('pre',at(k,st-60),'🕗',t('rPre'),(ty==='D'?ICO.D+' '+t('D'):ICO.N+' '+t('N'))+' · '+hm(st%1440));
+                if(nt.fp)add('fp',at(k,mins(c.fpStart)+(ty==='N'?720:0)),'👆',t('rFp'),tl+' · '+hm(mins(c.fpStart)+(ty==='N'?720:0))+'–'+hm(mins(c.fpEnd)+(ty==='N'?720:0)));
+                if(nt.locks){add('locksStart',at(k,st+5),'🔑',t('rLocksS'),tl);add('locksEnd',at(k,st+720-15),'🔑',t('rLocksE'),tl);}});
+              const su=sunTimes(k);
+              if(nt.lights){const a1=at(k,su.set),a2=at(k,su.rise);if(onAt(a1))add('lightsOn',a1,'💡',t('rLightOn'),t('rSunset')+' '+hm(su.set));if(onAt(a2))add('lightsOff',a2,'💡',t('rLightOff'),t('rSunrise')+' '+hm(su.rise));}
+              if(nt.logs){const a3=at(k,mins(c.logFrom));if(onAt(a3))add('logs',a3,'📒',t('rLogs'),c.logFrom+' – '+c.logTo);}}
+            if(sup&&nt.short)shortDays(k0,ymd(new Date(B+2*864e5))).filter(x=>x.team===c.myTeam).forEach(x=>add('short',at(kAdd(x.k,-1),18*60),'⚠️',t('rShort'),fmtK(x.k)+' · '+ICO[x.type]+' '+t(x.type)+' · '+t('short')+' '+x.short,x.k+x.type));
+            if(pm){if(nt.train)allTrainings().forEach(it=>add('train',at(kAdd(it.date,-1),10*60),'🎓',t('rTrain'),teamFull(it.team)+' · '+fmtK(it.date)+(it.time?' '+it.time:''),it.date+it.team));
+              if(nt.evals)for(let k=k0;k<=k1;k=kAdd(k,1)){if(kAdd(k,1).slice(8)==='01')add('evals',at(k,10*60),'⭐',t('rEvals'),MONTHS[L()][parse(k).getMonth()]);}
+              if(nt.stock&&S.ships&&S.ships.length){const last=S.ships.map(x=>x.date).sort().pop();for(let k=k0;k<=k1;k=kAdd(k,1))if(k>last&&parse(k).getDay()===parse(last).getDay())add('stock',at(k,10*60),'📦',t('rStock'),t('rStockB'));}}
+            if(nt.notes)S.notes.filter(x=>!x.done).forEach(x=>{const ms=at(x.date,mins(x.time||'09:00'));if(ms>=A&&ms<=B)out.push({kind:'note',key:'note_'+x.id,at:ms,title:'📌 '+x.text,body:fmtK(x.date)+' '+(x.time||'')});});
+            out.forEach(r=>{if(['lightsOn','lightsOff','logs'].indexOf(r.kind)>=0&&r.body.indexOf(t('teamWord'))<0)r.body+=' · '+teamFull(tm(r.at));});
+            return out.sort((a,b)=>a.at-b.at);}
           window.__t={sunTimes:(k)=>sunTimes(k),reminders:(a,b)=>reminders(a,b)};
 
           // ================= SETTINGS =================
@@ -1491,9 +1505,14 @@ jobs:
               <label>${t('anchor')}</label><input type="date" id="sAnc" value="${c.anchor}"><p class="muted" style="margin-top:4px">${t('hint')}</p></div>`;
             let ns={perm:true,exact:true};try{if(AB&&AB.notifStatus)ns=JSON.parse(AB.notifStatus());}catch(e){}const ntp=notifTypes();
             h+=`<div class="card"><h3>${t('notifs')}</h3><label class="chk"><input type="checkbox" id="nOn" ${notifEnabled()?'checked':''}>${t('notifOnL')}</label>`+
-              ['fp','locks','lights','logs','notes'].map(k=>`<label class="chk" style="padding-inline-start:20px"><input type="checkbox" data-nt="${k}" ${ntp[k]?'checked':''}>${t('nT_'+k)}</label>`).join('')+
+              notifKinds().map(k=>`<label class="chk" style="padding-inline-start:20px"><input type="checkbox" data-nt="${k}" ${ntp[k]?'checked':''}>${t('nT_'+k)}</label>`).join('')+
               `<div class="btns"><button class="btn sm" id="nPerm">${t('nPermB')} · ${ns.perm?t('nPermOk'):t('nPermNo')}</button><button class="btn sm" id="nExact">${t('nExactB')} · ${ns.exact?t('nPermOk'):t('nExactNo')}</button></div>
               <label>${t('locL')}</label><div class="row"><input type="number" step="0.0001" id="nLat" value="${c.lat}"><input type="number" step="0.0001" id="nLon" value="${c.lon}"></div></div>`;
+          EOF_FILE
+
+      - name: Create project files (32)
+        run: |
+          cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
             if(isSite())h+=`<div class="card"><h3>📍 ${t('modeSite')}</h3><label>${t('siteOf')}</label><div class="seg">${c.sites.map(x=>`<button data-ssite="${x.id}" class="${(c.siteId||'compound')===x.id?'on':''}">📍 ${esc(x.name)}</button>`).join('')}</div><label>${t('pinL')}</label><input id="sPin" type="password" inputmode="numeric" maxlength="6" value="${esc(c.pin||'')}">
               <label>${t('ckItemsL')}</label>${ckItems().map((it,i)=>`<div class="row" style="margin-bottom:6px"><input data-cki="${i}" value="${esc(it.name)}" style="flex:4"><button class="btn sm dang" data-ckd="${i}" style="flex:1">✕</button></div>`).join('')}<button class="btn full" id="ckA">${t('addItem')}</button></div>`;
             h+=`<div class="card"><h3>🧩 ${t('widgets')}</h3><button class="btn pri full" id="sWid">${t('addWidget')}</button></div>`;
@@ -1502,17 +1521,12 @@ jobs:
             h+=`<div class="card"><h3>💾 ${t('backup')}</h3><p class="muted">${t('fileHint')}</p><button class="btn pri full" id="bF">${t('shareFile')}</button>
               <label class="btn full" style="margin-top:8px;color:var(--text)">${t('restoreFile')}<input type="file" id="bI" accept=".json,application/json,text/plain,*/*" style="display:none"></label>
               <button class="btn full" id="bC">${t('copyText')}</button><label>${t('pasteText')}</label><textarea id="bT" style="min-height:50px"></textarea><button class="btn full" id="bR">${t('restore')}</button>
-              <button class="btn dang full" id="bX">${t('reset')}</button></div><p class="muted" style="text-align:center">v4.3<br>${t('credit')}<br><span dir="ltr">0924682644</span></p>`;
+              <button class="btn dang full" id="bX">${t('reset')}</button></div><p class="muted" style="text-align:center">v4.4<br>${t('credit')}<br><span dir="ltr">0924682644</span></p>`;
             v.innerHTML=h;
             v.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{c.lang=b.dataset.lang;repOut='';save();render();});
             v.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>{c.theme=b.dataset.th;save();render();});
             v.querySelectorAll('[data-mt]').forEach(b=>b.onclick=()=>{const k=+b.dataset.mt;c.myTeam=k;logSel=null;const m=meP();if(m&&m.team!==k)movePerson(m,k,m.site||'compound',ymd(now));save();render();});
             $('sMe').onchange=e=>{c.myName=e.target.value.trim();const m=meP();if(m&&c.myName){m.name=c.myName;}save();render();};
-          EOF_FILE
-
-      - name: Create project files (32)
-        run: |
-          cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
             v.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{const nm=b.dataset.mode;if(nm!=='pm'&&!meP()){c.mode=nm;startWizard();wz.mode=nm;wz.step=2;view='setup';render();return;}c.mode=nm;const m=meP();if(m){if(c.mode==='sup')setRole(m,'sup');else if(c.mode==='member'&&m.role==='sup')m.role='mem';}save();render();});
             $('sSetup').onclick=()=>{startWizard();view='setup';render();};
             v.querySelectorAll('[data-tedit]').forEach(b=>b.onclick=()=>teamEditor(+b.dataset.tedit));
@@ -1539,6 +1553,11 @@ jobs:
             $('bF').onclick=()=>shareFile('shifts-backup-'+ymd(now)+'.json','application/json',JSON.stringify(S));
             $('bI').onchange=e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>doRestore(String(r.result));r.readAsText(f);e.target.value='';};
             $('bC').onclick=()=>copyText(JSON.stringify(S));$('bR').onclick=()=>doRestore($('bT').value);
+          EOF_FILE
+
+      - name: Create project files (33)
+        run: |
+          cat >> 'app/src/main/assets/index.html' <<'EOF_FILE'
             $('bX').onclick=()=>confirmBox(t('resetQ'),()=>{S={cfg:S.cfg,logs:{},events:[],uni:[],warns:[],asg:[],trainings:[],ships:[],evals:[],eom:[],notes:[],ann:[],checks:{},attend:{},remDone:{},v:4};save();render();});}
 
           try{const raw=localStorage.getItem(KEY);if(raw)S=normalize(JSON.parse(raw));
@@ -1548,6 +1567,7 @@ jobs:
           render();
           setInterval(()=>{now=new Date();updBell();},30000);
           setInterval(()=>{const n=new Date();if(n.getMinutes()!==now.getMinutes()&&(view==='home'||view==='cal')&&!$('sheet').classList.contains('show')&&!(document.activeElement&&/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)))render();},30000);
+          setTimeout(()=>{try{const c=C(),AB=window.AndroidBridge;if(c.mode&&notifEnabled()&&!c.permAsked&&AB&&AB.notifStatus&&AB.requestNotifPerm&&!JSON.parse(AB.notifStatus()).perm){c.permAsked=true;save();AB.requestNotifPerm();}}catch(e){}},1500);
           document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(view==='home'||view==='cal')&&!$('sheet').classList.contains('show'))render();});
           })();
 
@@ -1576,7 +1596,7 @@ jobs:
           }
           EOF_FILE
 
-      - name: Create project files (33)
+      - name: Create project files (34)
         run: |
           mkdir -p 'app/src/main/java/com/mohamed/shifts'
           cat > 'app/src/main/java/com/mohamed/shifts/MainActivity.java' <<'EOF_FILE'
@@ -1747,7 +1767,7 @@ jobs:
                           Intent i = new Intent(Intent.ACTION_SEND);
           EOF_FILE
 
-      - name: Create project files (34)
+      - name: Create project files (35)
         run: |
           cat >> 'app/src/main/java/com/mohamed/shifts/MainActivity.java' <<'EOF_FILE'
                           i.setType("text/plain");
@@ -1871,7 +1891,7 @@ jobs:
           }
           EOF_FILE
 
-      - name: Create project files (35)
+      - name: Create project files (36)
         run: |
           mkdir -p 'app/src/main/java/com/mohamed/shifts'
           cat > 'app/src/main/java/com/mohamed/shifts/NotifCenter.java' <<'EOF_FILE'
@@ -2022,7 +2042,7 @@ jobs:
 
           EOF_FILE
 
-      - name: Create project files (36)
+      - name: Create project files (37)
         run: |
           cat >> 'app/src/main/java/com/mohamed/shifts/NotifCenter.java' <<'EOF_FILE'
               static void markDone(Context ctx, String key) {
@@ -2184,7 +2204,7 @@ jobs:
           }
           EOF_FILE
 
-      - name: Create project files (37)
+      - name: Create project files (38)
         run: |
           mkdir -p 'app/src/main/java/com/mohamed/shifts'
           cat > 'app/src/main/java/com/mohamed/shifts/ShiftCalc.java' <<'EOF_FILE'
@@ -2223,8 +2243,9 @@ jobs:
                   public String hoursLeftText;   // "18 س" / "1 يوم و6 س" / "أقل من ساعة"
                   public String todayType;       // D | N | O (calendar today)
                   public int todayPos;
-                  public String[] days = new String[5];
-                  public int[] dayDow = new int[5];
+                  public String[] days = new String[7];
+                  public int[] dayDow = new int[7];
+                  public int monthWork, monthDays, month;   // shifts in the current calendar month (rotation)
                   public int nextOffDay, nextOffMonth, nextOffDow;
                   public String nextOffText;     // "اليوم" or "بعد 2 يوم"
                   public long nextOffInDays;
@@ -2345,15 +2366,20 @@ jobs:
                       s.status = "O".equals(s.todayType) ? "OFF" : "BEFORE";
                       s.hoursLeftText = hoursText(s.shiftStart - now, c.lang);
                   }
-                  for (int k = 0; k < 5; k++) {
+                  for (int k = 0; k < 7; k++) {
+          EOF_FILE
+
+      - name: Create project files (39)
+        run: |
+          cat >> 'app/src/main/java/com/mohamed/shifts/ShiftCalc.java' <<'EOF_FILE'
                       s.days[k] = String.valueOf(PAT[idx(c, today + k, c.team)]);
                       s.dayDow[k] = calOf(today + k).get(Calendar.DAY_OF_WEEK);
                   }
-          EOF_FILE
-
-      - name: Create project files (38)
-        run: |
-          cat >> 'app/src/main/java/com/mohamed/shifts/ShiftCalc.java' <<'EOF_FILE'
+                  int dom = n.get(Calendar.DAY_OF_MONTH);
+                  s.monthDays = n.getActualMaximum(Calendar.DAY_OF_MONTH);
+                  s.month = n.get(Calendar.MONTH) + 1;
+                  long first = today - (dom - 1);
+                  for (int k = 0; k < s.monthDays; k++) if (PAT[idx(c, first + k, c.team)] != 'O') s.monthWork++;
                   long offEd = today;
                   if (!"O".equals(s.todayType)) {
                       for (int k = 1; k < 8; k++) if (PAT[idx(c, today + k, c.team)] == 'O') { offEd = today + k; break; }
@@ -2381,6 +2407,11 @@ jobs:
           public class WidgetMedium extends AppWidgetProvider {
               @Override
               public void onUpdate(Context ctx, AppWidgetManager m, int[] ids) {
+                  WidgetUpdater.updateAll(ctx);
+              }
+
+              @Override
+              public void onAppWidgetOptionsChanged(Context ctx, AppWidgetManager m, int id, android.os.Bundle opts) {
                   WidgetUpdater.updateAll(ctx);
               }
 
@@ -2445,7 +2476,7 @@ jobs:
           }
           EOF_FILE
 
-      - name: Create project files (39)
+      - name: Create project files (40)
         run: |
           mkdir -p 'app/src/main/java/com/mohamed/shifts'
           cat > 'app/src/main/java/com/mohamed/shifts/WidgetUpdater.java' <<'EOF_FILE'
@@ -2468,7 +2499,7 @@ jobs:
               public static final String TICK = "com.mohamed.shifts.WIDGET_TICK";
               private static final String[] DOW_AR = {"أحد", "اثنين", "ثلاثاء", "أربعاء", "خميس", "جمعة", "سبت"};
               private static final String[] DOW_EN = {"Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"};
-              private static final int[] DAY_IDS = {R.id.d0, R.id.d1, R.id.d2, R.id.d3, R.id.d4};
+              private static final int[] DAY_IDS = {R.id.d0, R.id.d1, R.id.d2, R.id.d3, R.id.d4, R.id.d5, R.id.d6};
 
               private WidgetUpdater() {}
 
@@ -2526,6 +2557,18 @@ jobs:
               private static int push(Context ctx, AppWidgetManager m, Class<?> cls, int layout, ShiftCalc.Config c, ShiftCalc.State s, int kind) {
                   int[] ids = m.getAppWidgetIds(new ComponentName(ctx, cls));
                   if (ids == null || ids.length == 0) return 0;
+                  if (kind == 0 && c != null && s != null && !"site".equals(c.mode)) {
+                      // medium widget: pick the big layout when the user stretched it
+                      for (int id : ids) {
+                          boolean big = isBig(m, id);
+                          RemoteViews v = new RemoteViews(ctx.getPackageName(), big ? R.layout.widget_large : layout);
+                          v.setOnClickPendingIntent(R.id.wRoot, openApp(ctx, kind));
+                          fillMedium(v, c, s, big ? 7 : 5);
+                          if (big) v.setTextViewText(R.id.wMonth, monthText(c, s));
+                          m.updateAppWidget(id, v);
+                      }
+                      return ids.length;
+                  }
                   RemoteViews v = new RemoteViews(ctx.getPackageName(), layout);
                   Intent open = new Intent(ctx, MainActivity.class).setAction(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
                           .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED);
@@ -2535,7 +2578,7 @@ jobs:
                   } else if ("site".equals(c.mode)) {
                       try { fillSite(ctx, v, c, kind); } catch (Exception e) { v.setTextViewText(R.id.wTitle, "افتح التطبيق مرة"); }
                   } else if (kind == 0) {
-                      fillMedium(v, c, s);
+                      fillMedium(v, c, s, 5);
                   } else if (kind == 1) {
                       fillSmall(v, c, s);
                   } else {
@@ -2546,6 +2589,37 @@ jobs:
               }
 
               private static boolean ar(ShiftCalc.Config c) { return !"en".equals(c.lang); }
+
+              private static PendingIntent openApp(Context ctx, int kind) {
+                  Intent open = new Intent(ctx, MainActivity.class).setAction(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
+                          .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED);
+                  return PendingIntent.getActivity(ctx, kind, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+              }
+
+              /** Big when the widget is taller than ~3 cells (either orientation). */
+              static boolean isBig(AppWidgetManager m, int id) {
+                  try {
+                      android.os.Bundle o = m.getAppWidgetOptions(id);
+                      int h = Math.max(o.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0), o.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, 0));
+                      return h >= 230;
+                  } catch (Exception e) {
+                      return false;
+                  }
+              }
+
+              private static final String[] MON_AR = {"يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"};
+              private static final String[] MON_EN = {"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
+
+          EOF_FILE
+
+      - name: Create project files (41)
+        run: |
+          cat >> 'app/src/main/java/com/mohamed/shifts/WidgetUpdater.java' <<'EOF_FILE'
+              static String monthText(ShiftCalc.Config c, ShiftCalc.State s) {
+                  int i = Math.max(0, Math.min(11, s.month - 1));
+                  return ar(c) ? "📅 " + MON_AR[i] + ": " + s.monthWork + " يوم خدمة من " + s.monthDays
+                          : "📅 " + MON_EN[i] + ": " + s.monthWork + " work days of " + s.monthDays;
+              }
 
               private static String hm(int min) {
                   min = ((min % 1440) + 1440) % 1440;
@@ -2582,11 +2656,6 @@ jobs:
                   return ar(c) ? "⏳ يبدأ بعد " + s.hoursLeftText : "⏳ Starts in " + s.hoursLeftText;
               }
 
-          EOF_FILE
-
-      - name: Create project files (40)
-        run: |
-          cat >> 'app/src/main/java/com/mohamed/shifts/WidgetUpdater.java' <<'EOF_FILE'
               private static int chipBg(ShiftCalc.State s) {
                   if ("ON".equals(s.status)) return R.drawable.chip_on;
                   if ("OFF".equals(s.status)) return R.drawable.chip_off;
@@ -2599,7 +2668,7 @@ jobs:
                   return hm(c.startMin + add) + (ar(c) ? " ← " : " → ") + hm(c.startMin + add + 720) + " · " + fp + hm(c.fpS + add) + "–" + hm(c.fpE + add);
               }
 
-              private static void fillMedium(RemoteViews v, ShiftCalc.Config c, ShiftCalc.State s) {
+              private static void fillMedium(RemoteViews v, ShiftCalc.Config c, ShiftCalc.State s, int cells) {
                   Calendar n = Calendar.getInstance();
                   int dw = n.get(Calendar.DAY_OF_WEEK) - 1;
                   v.setTextViewText(R.id.wHeader, c.header + " — " + (ar(c) ? DOW_AR[dw] : DOW_EN[dw]) + " " + n.get(Calendar.DAY_OF_MONTH));
@@ -2614,7 +2683,7 @@ jobs:
                   v.setTextViewText(R.id.wTimes, t);
                   v.setTextViewText(R.id.wChip, chipText(c, s));
                   v.setInt(R.id.wChip, "setBackgroundResource", chipBg(s));
-                  for (int k = 0; k < 5; k++) {
+                  for (int k = 0; k < cells; k++) {
                       int d = s.dayDow[k] - 1;
                       String lab = k == 0 ? (ar(c) ? "اليوم" : "Today") : (ar(c) ? DOW_AR[d] : DOW_EN[d]);
                       v.setTextViewText(DAY_IDS[k], lab + "\n" + icon(s.days[k]));
@@ -2656,6 +2725,11 @@ jobs:
                       v.setTextViewText(R.id.wIcon, icon(d.type));
                       v.setTextViewText(R.id.wTitle, (ar(c) ? "الآن: " : "Now: ") + tn);
                       int add = "N".equals(d.type) ? 720 : 0;
+          EOF_FILE
+
+      - name: Create project files (42)
+        run: |
+          cat >> 'app/src/main/java/com/mohamed/shifts/WidgetUpdater.java' <<'EOF_FILE'
                       v.setTextViewText(R.id.wTimes, typeName(c, d.type) + " · " + posName(c, d.pos) + " · " + hm(c.startMin + add) + (ar(c) ? " ← " : " → ") + hm(c.startMin + add + 720));
                       v.setTextViewText(R.id.wChip, (ar(c) ? "⏳ ينتهي بعد " : "⏳ Ends in ") + left);
                       v.setInt(R.id.wChip, "setBackgroundResource", R.drawable.chip_on);
@@ -2693,11 +2767,6 @@ jobs:
                           if (o.getLong("at") > now && !"openapp".equals(o.optString("key"))) return new String[]{o.optString("title"), String.valueOf(o.getLong("at"))};
                       }
                   } catch (Exception e) {
-          EOF_FILE
-
-      - name: Create project files (41)
-        run: |
-          cat >> 'app/src/main/java/com/mohamed/shifts/WidgetUpdater.java' <<'EOF_FILE'
                       // no list yet
                   }
                   return null;
@@ -2799,8 +2868,41 @@ jobs:
           </shape>
           EOF_FILE
 
-      - name: Create project files (42)
+      - name: Create project files (43)
         run: |
+          mkdir -p 'app/src/main/res/layout'
+          cat > 'app/src/main/res/layout/widget_large.xml' <<'EOF_FILE'
+          <?xml version="1.0" encoding="utf-8"?>
+          <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/wRoot"
+              android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+              android:padding="18dp" android:background="@drawable/widget_bg" android:layoutDirection="rtl">
+              <TextView android:id="@+id/wHeader" android:layout_width="match_parent" android:layout_height="wrap_content"
+                  android:textColor="#E6FFFFFF" android:textSize="15sp" android:gravity="start" android:maxLines="1" android:ellipsize="end" />
+              <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal" android:gravity="center_vertical">
+                  <TextView android:id="@+id/wIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="46sp" android:layout_marginEnd="12dp" android:text="🌙" />
+                  <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                      <TextView android:id="@+id/wTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                          android:textColor="#FFFFFFFF" android:textSize="26sp" android:textStyle="bold" android:gravity="start" android:maxLines="2" android:ellipsize="end" android:text="@string/app_name" />
+                      <TextView android:id="@+id/wTimes" android:layout_width="match_parent" android:layout_height="wrap_content"
+                          android:textColor="#E6FFFFFF" android:textSize="16sp" android:gravity="start" android:maxLines="2" android:ellipsize="end" />
+                  </LinearLayout>
+              </LinearLayout>
+              <TextView android:id="@+id/wChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                  android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="5dp" android:paddingBottom="5dp"
+                  android:textColor="#FFFFFFFF" android:textSize="16sp" android:textStyle="bold" android:background="@drawable/chip_before" />
+              <TextView android:id="@+id/wMonth" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                  android:textColor="#FFFFFFFF" android:textSize="16sp" android:gravity="start" android:maxLines="1" android:ellipsize="end" />
+              <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:minHeight="70dp" android:layout_marginTop="14dp" android:orientation="horizontal">
+                  <TextView android:id="@+id/d0" style="@style/WidgetDayL" />
+                  <TextView android:id="@+id/d1" style="@style/WidgetDayL" />
+                  <TextView android:id="@+id/d2" style="@style/WidgetDayL" />
+                  <TextView android:id="@+id/d3" style="@style/WidgetDayL" />
+                  <TextView android:id="@+id/d4" style="@style/WidgetDayL" />
+                  <TextView android:id="@+id/d5" style="@style/WidgetDayL" />
+                  <TextView android:id="@+id/d6" style="@style/WidgetDayL" />
+              </LinearLayout>
+          </LinearLayout>
+          EOF_FILE
           mkdir -p 'app/src/main/res/layout'
           cat > 'app/src/main/res/layout/widget_medium.xml' <<'EOF_FILE'
           <?xml version="1.0" encoding="utf-8"?>
@@ -2821,7 +2923,7 @@ jobs:
               <TextView android:id="@+id/wChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"
                   android:paddingStart="10dp" android:paddingEnd="10dp" android:paddingTop="3dp" android:paddingBottom="3dp"
                   android:textColor="#FFFFFFFF" android:textSize="12sp" android:textStyle="bold" android:background="@drawable/chip_before" />
-              <LinearLayout android:layout_width="match_parent" android:layout_height="38dp" android:layout_marginTop="8dp" android:orientation="horizontal">
+              <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:minHeight="38dp" android:layout_marginTop="8dp" android:orientation="horizontal">
                   <TextView android:id="@+id/d0" style="@style/WidgetDay" />
                   <TextView android:id="@+id/d1" style="@style/WidgetDay" />
                   <TextView android:id="@+id/d2" style="@style/WidgetDay" />
@@ -2830,6 +2932,9 @@ jobs:
               </LinearLayout>
           </LinearLayout>
           EOF_FILE
+
+      - name: Create project files (44)
+        run: |
           mkdir -p 'app/src/main/res/layout'
           cat > 'app/src/main/res/layout/widget_off.xml' <<'EOF_FILE'
           <?xml version="1.0" encoding="utf-8"?>
@@ -2894,11 +2999,13 @@ jobs:
                   <item name="android:textSize">11sp</item>
                   <item name="android:background">@drawable/cell</item>
               </style>
+              <style name="WidgetDayL" parent="WidgetDay">
+                  <item name="android:textSize">15sp</item>
+                  <item name="android:layout_marginStart">3dp</item>
+                  <item name="android:layout_marginEnd">3dp</item>
+              </style>
           </resources>
           EOF_FILE
-
-      - name: Create project files (43)
-        run: |
           mkdir -p 'app/src/main/res/xml'
           cat > 'app/src/main/res/xml/widget_medium_info.xml' <<'EOF_FILE'
           <?xml version="1.0" encoding="utf-8"?>
@@ -2963,5 +3070,5 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          name: Shifts v4.3 build ${{ github.run_number }}
+          name: Shifts v4.4 build ${{ github.run_number }}
           files: Shifts.apk
